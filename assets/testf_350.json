@@ -1,0 +1,5252 @@
+[
+  {
+    "id": 1,
+    "category": "Dil bilgisi",
+    "question": "The rescue crew was proud _____ its quick response.",
+    "options": [
+      "with",
+      "to",
+      "of",
+      "at"
+    ],
+    "answer": "C",
+    "translation": "-den veya -in",
+    "promptTr": "Kurtarma ekibi hızlı müdahalesiyle gurur duydu.",
+    "explanation": "Önceki sıfat ya da isim of ile bir bütün oluşturur."
+  },
+  {
+    "id": 2,
+    "category": "Dil bilgisi",
+    "question": "The orchestra played for free, _____ delighted the organizers.",
+    "options": [
+      "what",
+      "whom",
+      "which",
+      "that"
+    ],
+    "answer": "C",
+    "translation": "… olan veya bu durum",
+    "promptTr": "Orkestranın ücretsiz çalması organizatörleri sevindirdi.",
+    "explanation": "Virgülle ayrılan açıklamada cansız bir varlığa ya da önceki olayın tamamına which ile dönülür."
+  },
+  {
+    "id": 3,
+    "category": "Dil bilgisi",
+    "question": "The first witness was unavailable, so we called _____ witness.",
+    "options": [
+      "another",
+      "others",
+      "other",
+      "the others"
+    ],
+    "answer": "A",
+    "translation": "bir tane daha",
+    "promptTr": "İlk tanığa ulaşılamadı, biz de başka bir tanık çağırdık.",
+    "explanation": "Ek bir tekil sayılabilir isim için another kullanılır."
+  },
+  {
+    "id": 4,
+    "category": "Dil bilgisi",
+    "question": "One of my students _____ won three prizes so far.",
+    "options": [
+      "have",
+      "was",
+      "has",
+      "is"
+    ],
+    "answer": "C",
+    "translation": "… yaptı, … oldu",
+    "promptTr": "Öğrencilerimden biri şimdiye kadar üç ödül kazandı.",
+    "explanation": "Tekil özneyle geçmişten bugüne uzanan tamamlanmış eylem has ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 5,
+    "category": "Dil bilgisi",
+    "question": "Four poems were selected, two of _____ were written in Welsh.",
+    "options": [
+      "that",
+      "which",
+      "what",
+      "whom"
+    ],
+    "answer": "B",
+    "translation": "… olan veya bu durum",
+    "promptTr": "Dört şiir seçildi. İkisi Galce yazılmıştı.",
+    "explanation": "Virgülle ayrılan açıklamada cansız bir varlığa ya da önceki olayın tamamına which ile dönülür."
+  },
+  {
+    "id": 6,
+    "category": "Dil bilgisi",
+    "question": "Why are these benches _____ removed by workers today?",
+    "options": [
+      "be",
+      "been",
+      "have",
+      "being"
+    ],
+    "answer": "D",
+    "translation": "yapılmakta olan",
+    "promptTr": "Bugün bu bankları işçiler neden kaldırıyor?",
+    "explanation": "Şu anda süren edilgen işlem is veya are ardından being ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 7,
+    "category": "Dil bilgisi",
+    "question": "Lina hopes to become _____ architect.  (Ø = no article)",
+    "options": [
+      "a",
+      "an",
+      "Ø",
+      "some of"
+    ],
+    "answer": "B",
+    "translation": "bir",
+    "promptTr": "Lina mimar olmayı umuyor.",
+    "explanation": "İlk kez sözü edilen tekil isim ünlü bir sesle başladığında an kullanılır."
+  },
+  {
+    "id": 8,
+    "category": "Dil bilgisi",
+    "question": "Nobody in either class _____ ever visited Peru.",
+    "options": [
+      "has",
+      "is",
+      "was",
+      "have"
+    ],
+    "answer": "A",
+    "translation": "… yaptı, … oldu",
+    "promptTr": "İki sınıftan da hiç kimse bugüne kadar Peru’ya gitmedi.",
+    "explanation": "Tekil özneyle geçmişten bugüne uzanan tamamlanmış eylem has ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 9,
+    "category": "Dil bilgisi",
+    "question": "The actors made the costumes all by _____.",
+    "options": [
+      "them",
+      "themselves",
+      "they",
+      "their"
+    ],
+    "answer": "B",
+    "translation": "kendileri",
+    "promptTr": "Oyuncular kostümleri tamamen kendileri yaptılar.",
+    "explanation": "Özne ve eylemden etkilenen kişiler aynı olduğunda çoğul dönüşlü zamir gerekir."
+  },
+  {
+    "id": 10,
+    "category": "Dil bilgisi",
+    "question": "The curtains _____ moving when I woke up last night.",
+    "options": [
+      "were",
+      "are",
+      "has",
+      "was"
+    ],
+    "answer": "A",
+    "translation": "… yapıyorlardı",
+    "promptTr": "Dün gece uyandığımda perdeler hareket ediyordu.",
+    "explanation": "Geçmişte devam eden eylem çoğul özne ile were ve -ing alır."
+  },
+  {
+    "id": 11,
+    "category": "Dil bilgisi",
+    "question": "We cannot publish the photo _____ the owner agrees.",
+    "options": [
+      "so that",
+      "unless",
+      "whereas",
+      "as if"
+    ],
+    "answer": "B",
+    "translation": "… olmadıkça",
+    "promptTr": "Sahibi kabul etmedikçe fotoğrafı yayımlayamayız.",
+    "explanation": "Unless gerçekleşmesi gereken koşulun yokluğunu ifade eder."
+  },
+  {
+    "id": 12,
+    "category": "Dil bilgisi",
+    "question": "I _____ reading in bed when the earthquake struck last night.",
+    "options": [
+      "is",
+      "were",
+      "was",
+      "has"
+    ],
+    "answer": "C",
+    "translation": "… yapıyordu",
+    "promptTr": "Dün gece deprem olduğunda yatakta kitap okuyordum.",
+    "explanation": "Geçmişte belirli bir anda süren eylem tekil özneyle was ve -ing alır."
+  },
+  {
+    "id": 13,
+    "category": "Dil bilgisi",
+    "question": "The attic was filled _____ forgotten toys.",
+    "options": [
+      "to",
+      "at",
+      "of",
+      "with"
+    ],
+    "answer": "D",
+    "translation": "ile",
+    "promptTr": "Tavan arası unutulmuş oyuncaklarla doluydu.",
+    "explanation": "Önceki sözcük with edatıyla ilişki kurar."
+  },
+  {
+    "id": 14,
+    "category": "Dil bilgisi",
+    "question": "We sold very _____ umbrellas during the drought.",
+    "options": [
+      "few",
+      "little",
+      "every",
+      "much"
+    ],
+    "answer": "A",
+    "translation": "çok az sayıda",
+    "promptTr": "Kuraklık sırasında çok az şemsiye sattık.",
+    "explanation": "Very few sonrasında sayılabilir çoğul isim gerekir."
+  },
+  {
+    "id": 15,
+    "category": "Dil bilgisi",
+    "question": "This is the studio _____ my mother learned to dance.",
+    "options": [
+      "where",
+      "whose",
+      "whom",
+      "which"
+    ],
+    "answer": "A",
+    "translation": "… yer",
+    "promptTr": "Burası annemin dans etmeyi öğrendiği stüdyo.",
+    "explanation": "Yan cümlede özne ve yüklem tamamdır. Yer bilgisini where sağlar."
+  },
+  {
+    "id": 16,
+    "category": "Dil bilgisi",
+    "question": "How _____ research went into the documentary?",
+    "options": [
+      "few",
+      "several",
+      "much",
+      "many"
+    ],
+    "answer": "C",
+    "translation": "ne kadar",
+    "promptTr": "Belgesel için ne kadar araştırma yapıldı?",
+    "explanation": "How much sayılamayan bir miktarı sorar."
+  },
+  {
+    "id": 17,
+    "category": "Dil bilgisi",
+    "question": "She asked _____ or not I could attend the reception.",
+    "options": [
+      "whether",
+      "how",
+      "what",
+      "that"
+    ],
+    "answer": "A",
+    "translation": "… olup olmadığı",
+    "promptTr": "Resepsiyona katılıp katılamayacağımı sordu.",
+    "explanation": "Or not ile iki olasılık arasında karar veya belirsizlik anlatılır."
+  },
+  {
+    "id": 18,
+    "category": "Dil bilgisi",
+    "question": "The children introduced _____ to their new neighbors.",
+    "options": [
+      "themselves",
+      "them",
+      "their",
+      "they"
+    ],
+    "answer": "A",
+    "translation": "kendileri",
+    "promptTr": "Çocuklar yeni komşularına kendilerini tanıttılar.",
+    "explanation": "Özne ve eylemden etkilenen kişiler aynı olduğunda çoğul dönüşlü zamir gerekir."
+  },
+  {
+    "id": 19,
+    "category": "Dil bilgisi",
+    "question": "The suitcase felt heavier _____ I remembered.",
+    "options": [
+      "as",
+      "than",
+      "that",
+      "when"
+    ],
+    "answer": "B",
+    "translation": "…-den, …-dan",
+    "promptTr": "Valiz hatırladığımdan ağır geldi.",
+    "explanation": "Karşılaştırma derecesiyle iki öğeyi than bağlar."
+  },
+  {
+    "id": 20,
+    "category": "Dil bilgisi",
+    "question": "It was such _____ unique opportunity that I accepted at once.  (Ø = no article)",
+    "options": [
+      "many",
+      "an",
+      "a",
+      "Ø"
+    ],
+    "answer": "C",
+    "translation": "bir",
+    "promptTr": "Öylesine eşsiz bir fırsattı ki hemen kabul ettim.",
+    "explanation": "Ünsüz sesle başlayan tekil belirsiz isim a alır. Yazılıştan çok okunuşa bakın."
+  },
+  {
+    "id": 21,
+    "category": "Dil bilgisi",
+    "question": "Please concentrate _____ the rhythm rather than the lyrics.",
+    "options": [
+      "at",
+      "from",
+      "of",
+      "on"
+    ],
+    "answer": "D",
+    "translation": "üzerinde veya -e bağlı",
+    "promptTr": "Lütfen şarkı sözlerinden çok ritme odaklanın.",
+    "explanation": "Bu kullanımda fiil ya da sıfat on edatıyla tamamlanır."
+  },
+  {
+    "id": 22,
+    "category": "Dil bilgisi",
+    "question": "Not until midnight _____ the last guest leave.",
+    "options": [
+      "did",
+      "had",
+      "was",
+      "has"
+    ],
+    "answer": "A",
+    "translation": "geçmiş zaman yardımcı fiili",
+    "promptTr": "Son konuk ancak gece yarısında ayrıldı.",
+    "explanation": "Başa alınan sınırlayıcı ifadeden sonra geçmiş zamanda devrik yapı did ve yalın fiille kurulur."
+  },
+  {
+    "id": 23,
+    "category": "Dil bilgisi",
+    "question": "Several species _____ disappeared from this lake since 1990.",
+    "options": [
+      "was",
+      "have",
+      "has",
+      "is"
+    ],
+    "answer": "B",
+    "translation": "… yaptılar",
+    "promptTr": "1990’dan beri bu gölden birkaç tür kayboldu.",
+    "explanation": "Çoğul özneyle bugüne kadarki deneyim veya değişim have ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 24,
+    "category": "Dil bilgisi",
+    "question": "If he knew the password, he _____ open the file for us now.",
+    "options": [
+      "had",
+      "will",
+      "have",
+      "would"
+    ],
+    "answer": "D",
+    "translation": "… yapardım",
+    "promptTr": "Şifreyi bilseydi şimdi dosyayı bizim için açardı.",
+    "explanation": "Gerçek dışı şimdiki koşulun sonucunda would ve yalın fiil gerekir."
+  },
+  {
+    "id": 25,
+    "category": "Dil bilgisi",
+    "question": "Do you know the boy _____ bicycle is blocking the gate?",
+    "options": [
+      "whom",
+      "which",
+      "whose",
+      "who"
+    ],
+    "answer": "C",
+    "translation": "… olan, …-in",
+    "promptTr": "Bisikleti kapının önünü tıkayan çocuğu tanıyor musun?",
+    "explanation": "Boşluktan sonraki isim önceki kişiye veya kuruluşa aittir. İyelik için whose gerekir."
+  },
+  {
+    "id": 26,
+    "category": "Dil bilgisi",
+    "question": "If I spoke Korean, I _____ translate this menu myself.",
+    "options": [
+      "will",
+      "would",
+      "have",
+      "had"
+    ],
+    "answer": "B",
+    "translation": "… yapardım",
+    "promptTr": "Korece bilseydim bu menüyü kendim çevirirdim.",
+    "explanation": "Gerçek dışı şimdiki koşulun sonucunda would ve yalın fiil gerekir."
+  },
+  {
+    "id": 27,
+    "category": "Dil bilgisi",
+    "question": "The artist about _____ the documentary was made died at ninety.",
+    "options": [
+      "whom",
+      "who",
+      "whose",
+      "that"
+    ],
+    "answer": "A",
+    "translation": "ilgili kişi",
+    "promptTr": "Hakkında belgesel yapılan sanatçı doksan yaşında öldü.",
+    "explanation": "Bir edattan hemen sonra kişiye gönderme yapan resmî nesne zamiri whom olur."
+  },
+  {
+    "id": 28,
+    "category": "Dil bilgisi",
+    "question": "If the net had been stronger, it _____ held the fish last night.",
+    "options": [
+      "had",
+      "will have",
+      "would have",
+      "would"
+    ],
+    "answer": "C",
+    "translation": "… yapmış olurdu",
+    "promptTr": "Ağ daha sağlam olsaydı dün gece balığı tutardı.",
+    "explanation": "Geçmişte gerçekleşmeyen koşulun sonucu would have ve üçüncü biçimle kurulur."
+  },
+  {
+    "id": 29,
+    "category": "Dil bilgisi",
+    "question": "The shop was busy _____ it had just opened.",
+    "options": [
+      "although",
+      "during",
+      "despite",
+      "because of"
+    ],
+    "answer": "A",
+    "translation": "… rağmen",
+    "promptTr": "Mağaza yeni açılmasına rağmen yoğundu.",
+    "explanation": "Ardından özne ve çekimli fiil gelen zıtlık cümlesini although bağlar."
+  },
+  {
+    "id": 30,
+    "category": "Dil bilgisi",
+    "question": "The quality of these recordings _____ improved since last year.",
+    "options": [
+      "was",
+      "have",
+      "has",
+      "is"
+    ],
+    "answer": "C",
+    "translation": "… yaptı, … oldu",
+    "promptTr": "Bu kayıtların kalitesi geçen yıldan beri arttı.",
+    "explanation": "Tekil özneyle geçmişten bugüne uzanan tamamlanmış eylem has ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 31,
+    "category": "Dil bilgisi",
+    "question": "Please separate the whites _____ the yolks.",
+    "options": [
+      "for",
+      "of",
+      "at",
+      "from"
+    ],
+    "answer": "D",
+    "translation": "-den, -dan",
+    "promptTr": "Lütfen yumurta aklarını sarılarından ayırın.",
+    "explanation": "Ayrılma, korunma ya da kaynak ilişkisi from ile kurulur."
+  },
+  {
+    "id": 32,
+    "category": "Dil bilgisi",
+    "question": "Our new apartment is slightly quieter _____ our old one.",
+    "options": [
+      "that",
+      "as",
+      "when",
+      "than"
+    ],
+    "answer": "D",
+    "translation": "…-den, …-dan",
+    "promptTr": "Yeni dairemiz eskisinden biraz daha sessiz.",
+    "explanation": "Karşılaştırma derecesiyle iki öğeyi than bağlar."
+  },
+  {
+    "id": 33,
+    "category": "Dil bilgisi",
+    "question": "He spoke _____ quietly that the microphone barely picked up his voice.",
+    "options": [
+      "enough",
+      "too",
+      "so",
+      "such"
+    ],
+    "answer": "C",
+    "translation": "o kadar",
+    "promptTr": "O kadar sessiz konuştu ki mikrofon sesini zar zor aldı.",
+    "explanation": "Sıfat veya zarfın ardından sonuç bildiren that geldiğinde so kullanılır."
+  },
+  {
+    "id": 34,
+    "category": "Dil bilgisi",
+    "question": "Two old mills have _____ converted into homes by a developer.",
+    "options": [
+      "be",
+      "being",
+      "was",
+      "been"
+    ],
+    "answer": "D",
+    "translation": "edilgen yapı",
+    "promptTr": "Bir müteahhit iki eski değirmeni konuta dönüştürdü.",
+    "explanation": "Have veya has sonrasında edilgen yapı için been ve üçüncü biçim kullanılır."
+  },
+  {
+    "id": 35,
+    "category": "Dil bilgisi",
+    "question": "The performance may _____ canceled if it rains.",
+    "options": [
+      "are",
+      "be",
+      "been",
+      "being"
+    ],
+    "answer": "B",
+    "translation": "edilgen yapı",
+    "promptTr": "Yağmur yağarsa gösteri iptal edilebilir.",
+    "explanation": "Kip fiilinden sonra edilgenlik be ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 36,
+    "category": "Dil bilgisi",
+    "question": "The café remained popular _____ higher prices.",
+    "options": [
+      "even though",
+      "despite",
+      "whereas",
+      "although"
+    ],
+    "answer": "B",
+    "translation": "… rağmen",
+    "promptTr": "Fiyatların yükselmesine rağmen kafe popülerliğini korudu.",
+    "explanation": "Zıtlık bildiren isim grubu veya -ing biçimi doğrudan despite ile bağlanır."
+  },
+  {
+    "id": 37,
+    "category": "Dil bilgisi",
+    "question": "The plant will die _____ someone waters it soon.",
+    "options": [
+      "unless",
+      "as if",
+      "so that",
+      "whereas"
+    ],
+    "answer": "A",
+    "translation": "… olmadıkça",
+    "promptTr": "Biri yakında sulamazsa bitki ölecek.",
+    "explanation": "Unless gerçekleşmesi gereken koşulun yokluğunu ifade eder."
+  },
+  {
+    "id": 38,
+    "category": "Dil bilgisi",
+    "question": "Their garden is twice the size of _____.",
+    "options": [
+      "us",
+      "ourselves",
+      "ours",
+      "our"
+    ],
+    "answer": "C",
+    "translation": "bizimki",
+    "promptTr": "Onların bahçesi bizimkinin iki katı büyüklüğünde.",
+    "explanation": "Our ardından isim ister. Ours isim grubunun tamamının yerini alır."
+  },
+  {
+    "id": 39,
+    "category": "Dil bilgisi",
+    "question": "We reached the summit _____ our lack of experience.",
+    "options": [
+      "despite",
+      "even though",
+      "although",
+      "whereas"
+    ],
+    "answer": "A",
+    "translation": "… rağmen",
+    "promptTr": "Deneyimsizliğimize rağmen zirveye ulaştık.",
+    "explanation": "Zıtlık bildiren isim grubu veya -ing biçimi doğrudan despite ile bağlanır."
+  },
+  {
+    "id": 40,
+    "category": "Dil bilgisi",
+    "question": "Can you spare half _____ hour for me?  (Ø = no article)",
+    "options": [
+      "Ø",
+      "some of",
+      "an",
+      "a"
+    ],
+    "answer": "C",
+    "translation": "bir",
+    "promptTr": "Bana yarım saat ayırabilir misin?",
+    "explanation": "İlk kez sözü edilen tekil isim ünlü bir sesle başladığında an kullanılır."
+  },
+  {
+    "id": 41,
+    "category": "Dil bilgisi",
+    "question": "The island needs _____ emergency shelter of some kind.  (Ø = no article)",
+    "options": [
+      "an",
+      "Ø",
+      "a",
+      "some of"
+    ],
+    "answer": "A",
+    "translation": "bir",
+    "promptTr": "Adanın bir tür acil durum sığınağına ihtiyacı var.",
+    "explanation": "İlk kez sözü edilen tekil isim ünlü bir sesle başladığında an kullanılır."
+  },
+  {
+    "id": 42,
+    "category": "Dil bilgisi",
+    "question": "The message _____ on the mirror faded quickly.",
+    "options": [
+      "wrote",
+      "written",
+      "write",
+      "writing"
+    ],
+    "answer": "B",
+    "translation": "yazılan veya yazılmış",
+    "promptTr": "Aynaya yazılan mesaj hızla silikleşti.",
+    "explanation": "Write fiilinin üçüncü biçimi written olur. Burada edilgenlik veya tamamlanmış eylem bildirir."
+  },
+  {
+    "id": 43,
+    "category": "Dil bilgisi",
+    "question": "Our guide advised us _____ until sunrise.",
+    "options": [
+      "waiting",
+      "wait",
+      "waited",
+      "to wait"
+    ],
+    "answer": "D",
+    "translation": "beklemek",
+    "promptTr": "Rehberimiz gün doğana kadar beklememizi önerdi.",
+    "explanation": "Bir kişiden bir şey yapması istendiğinde bu fiiller nesne ve to ile mastar alır."
+  },
+  {
+    "id": 44,
+    "category": "Dil bilgisi",
+    "question": "This is _____ same jacket I wore at graduation.  (Ø = no article)",
+    "options": [
+      "an",
+      "the",
+      "a",
+      "Ø"
+    ],
+    "answer": "B",
+    "translation": "belirli olan",
+    "promptTr": "Bu mezuniyette giydiğim ceketin aynısı.",
+    "explanation": "Bağlam hangi varlığın kastedildiğini tekilleştirir. Bu yüzden the gerekir."
+  },
+  {
+    "id": 45,
+    "category": "Dil bilgisi",
+    "question": "How _____ flights of stairs lead to the roof?",
+    "options": [
+      "little",
+      "much",
+      "many",
+      "every"
+    ],
+    "answer": "C",
+    "translation": "kaç tane",
+    "promptTr": "Çatıya kaç merdiven kolu çıkıyor?",
+    "explanation": "How many çoğul sayılabilir birimlerin sayısını sorar."
+  },
+  {
+    "id": 46,
+    "category": "Dil bilgisi",
+    "question": "Very _____ theaters still show silent films.",
+    "options": [
+      "every",
+      "little",
+      "few",
+      "much"
+    ],
+    "answer": "C",
+    "translation": "çok az sayıda",
+    "promptTr": "Çok az sinema hâlâ sessiz film gösteriyor.",
+    "explanation": "Very few sonrasında sayılabilir çoğul isim gerekir."
+  },
+  {
+    "id": 47,
+    "category": "Dil bilgisi",
+    "question": "It took longer _____ anyone had predicted.",
+    "options": [
+      "as",
+      "than",
+      "when",
+      "that"
+    ],
+    "answer": "B",
+    "translation": "…-den, …-dan",
+    "promptTr": "Herkesin tahmininden daha uzun sürdü.",
+    "explanation": "Karşılaştırma derecesiyle iki öğeyi than bağlar."
+  },
+  {
+    "id": 48,
+    "category": "Dil bilgisi",
+    "question": "If we owned a telescope, we _____ watch the stars every night.",
+    "options": [
+      "will",
+      "have",
+      "had",
+      "would"
+    ],
+    "answer": "D",
+    "translation": "… yapardım",
+    "promptTr": "Teleskobumuz olsaydı her gece yıldızları izlerdik.",
+    "explanation": "Gerçek dışı şimdiki koşulun sonucunda would ve yalın fiil gerekir."
+  },
+  {
+    "id": 49,
+    "category": "Dil bilgisi",
+    "question": "The door will not open _____ you enter the correct code.",
+    "options": [
+      "unless",
+      "whereas",
+      "so that",
+      "as if"
+    ],
+    "answer": "A",
+    "translation": "… olmadıkça",
+    "promptTr": "Doğru kodu girmezsen kapı açılmaz.",
+    "explanation": "Unless gerçekleşmesi gereken koşulun yokluğunu ifade eder."
+  },
+  {
+    "id": 50,
+    "category": "Dil bilgisi",
+    "question": "The symptoms in adults differ from _____ in children.",
+    "options": [
+      "those",
+      "it",
+      "this",
+      "that"
+    ],
+    "answer": "A",
+    "translation": "… olanlar",
+    "promptTr": "Yetişkinlerdeki belirtiler çocuklardakilerden farklıdır.",
+    "explanation": "Karşılaştırmada tekrar edilmeyen çoğul ismi those karşılar."
+  },
+  {
+    "id": 51,
+    "category": "Dil bilgisi",
+    "question": "The winning entry was a design of _____.",
+    "options": [
+      "ourselves",
+      "our",
+      "us",
+      "ours"
+    ],
+    "answer": "D",
+    "translation": "bizimki",
+    "promptTr": "Kazanan çalışma bizim tasarımlarımızdan biriydi.",
+    "explanation": "Our ardından isim ister. Ours isim grubunun tamamının yerini alır."
+  },
+  {
+    "id": 52,
+    "category": "Dil bilgisi",
+    "question": "This fabric is ideal _____ making summer dresses.",
+    "options": [
+      "at",
+      "of",
+      "on",
+      "for"
+    ],
+    "answer": "D",
+    "translation": "için",
+    "promptTr": "Bu kumaş yazlık elbise dikmek için idealdir.",
+    "explanation": "Önceki ifade for ile amaç, gerekçe veya karşılık bildirir."
+  },
+  {
+    "id": 53,
+    "category": "Dil bilgisi",
+    "question": "I bought a violin and a flute. Only _____ violin needs repairs.  (Ø = no article)",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "Ø"
+    ],
+    "answer": "C",
+    "translation": "belirli olan",
+    "promptTr": "Bir keman ve bir flüt aldım. Yalnızca kemanın onarılması gerekiyor.",
+    "explanation": "Bağlam hangi varlığın kastedildiğini tekilleştirir. Bu yüzden the gerekir."
+  },
+  {
+    "id": 54,
+    "category": "Dil bilgisi",
+    "question": "Has the guest list _____ approved by both hosts?",
+    "options": [
+      "been",
+      "was",
+      "be",
+      "being"
+    ],
+    "answer": "A",
+    "translation": "edilgen yapı",
+    "promptTr": "Konuk listesi her iki ev sahibi tarafından onaylandı mı?",
+    "explanation": "Have veya has sonrasında edilgen yapı için been ve üçüncü biçim kullanılır."
+  },
+  {
+    "id": 55,
+    "category": "Dil bilgisi",
+    "question": "Of all my drawings, this is _____ least detailed.  (Ø = no article)",
+    "options": [
+      "Ø",
+      "a",
+      "the",
+      "an"
+    ],
+    "answer": "C",
+    "translation": "belirli olan",
+    "promptTr": "Tüm çizimlerim arasında en az ayrıntılı olan bu.",
+    "explanation": "Bağlam hangi varlığın kastedildiğini tekilleştirir. Bu yüzden the gerekir."
+  },
+  {
+    "id": 56,
+    "category": "Dil bilgisi",
+    "question": "By the time the curtain rose, the audience _____ already fallen silent.",
+    "options": [
+      "has",
+      "had",
+      "will",
+      "have"
+    ],
+    "answer": "B",
+    "translation": "… yapmıştı",
+    "promptTr": "Perde açıldığında seyirciler çoktan sessizliğe bürünmüştü.",
+    "explanation": "Geçmişteki bir andan daha önce biten eylem için past perfect gerekir."
+  },
+  {
+    "id": 57,
+    "category": "Dil bilgisi",
+    "question": "The soup was _____ hot that nobody could taste it.",
+    "options": [
+      "enough",
+      "such",
+      "so",
+      "too"
+    ],
+    "answer": "C",
+    "translation": "o kadar",
+    "promptTr": "Çorba o kadar sıcaktı ki kimse tadına bakamadı.",
+    "explanation": "Sıfat veya zarfın ardından sonuç bildiren that geldiğinde so kullanılır."
+  },
+  {
+    "id": 58,
+    "category": "Dil bilgisi",
+    "question": "The guard let us _____ through the side gate.",
+    "options": [
+      "leaving",
+      "leave",
+      "to leave",
+      "left"
+    ],
+    "answer": "B",
+    "translation": "ayrılmak veya bırakmak",
+    "promptTr": "Görevli yan kapıdan çıkmamıza izin verdi.",
+    "explanation": "Buradaki yapı ikinci fiilin yalın biçimini gerektirir."
+  },
+  {
+    "id": 59,
+    "category": "Dil bilgisi",
+    "question": "His lack of sleep resulted _____ several careless mistakes.",
+    "options": [
+      "at",
+      "of",
+      "to",
+      "in"
+    ],
+    "answer": "D",
+    "translation": "içinde veya konusunda",
+    "promptTr": "Uykusuzluğu birkaç dikkatsizlik hatasına yol açtı.",
+    "explanation": "Buradaki kalıp isim ya da fiil grubunu in edatıyla bağlar."
+  },
+  {
+    "id": 60,
+    "category": "Dil bilgisi",
+    "question": "Two students refused _____ the debate.",
+    "options": [
+      "joining",
+      "to join",
+      "join",
+      "joined"
+    ],
+    "answer": "B",
+    "translation": "katılmak",
+    "promptTr": "İki öğrenci tartışmaya katılmayı reddetti.",
+    "explanation": "Önceki fiil bu anlamda to ile mastar alır."
+  },
+  {
+    "id": 61,
+    "category": "Dil bilgisi",
+    "question": "Have you ever _____ a letter to a newspaper?",
+    "options": [
+      "write",
+      "wrote",
+      "writing",
+      "written"
+    ],
+    "answer": "D",
+    "translation": "yazılan veya yazılmış",
+    "promptTr": "Hiç gazeteye mektup yazdın mı?",
+    "explanation": "Write fiilinin üçüncü biçimi written olur. Burada edilgenlik veya tamamlanmış eylem bildirir."
+  },
+  {
+    "id": 62,
+    "category": "Dil bilgisi",
+    "question": "The castle is _____ restored while the gardens remain open.",
+    "options": [
+      "have",
+      "been",
+      "be",
+      "being"
+    ],
+    "answer": "D",
+    "translation": "yapılmakta olan",
+    "promptTr": "Bahçeler açık kalırken kale restore ediliyor.",
+    "explanation": "Şu anda süren edilgen işlem is veya are ardından being ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 63,
+    "category": "Dil bilgisi",
+    "question": "Those muddy boots are definitely _____. We left them outside.",
+    "options": [
+      "ours",
+      "ourselves",
+      "us",
+      "our"
+    ],
+    "answer": "A",
+    "translation": "bizimki",
+    "promptTr": "Bu çamurlu botlar kesinlikle bizim. Onları dışarıda bıraktık.",
+    "explanation": "Our ardından isim ister. Ours isim grubunun tamamının yerini alır."
+  },
+  {
+    "id": 64,
+    "category": "Dil bilgisi",
+    "question": "We watched _____ sun disappear behind the hills.  (Ø = no article)",
+    "options": [
+      "Ø",
+      "an",
+      "the",
+      "a"
+    ],
+    "answer": "C",
+    "translation": "belirli olan",
+    "promptTr": "Güneşin tepelerin ardında kaybolmasını izledik.",
+    "explanation": "Bağlam hangi varlığın kastedildiğini tekilleştirir. Bu yüzden the gerekir."
+  },
+  {
+    "id": 65,
+    "category": "Dil bilgisi",
+    "question": "The climbers blamed _____ for getting lost.",
+    "options": [
+      "them",
+      "themselves",
+      "their",
+      "they"
+    ],
+    "answer": "B",
+    "translation": "kendileri",
+    "promptTr": "Dağcılar kayboldukları için kendilerini suçladılar.",
+    "explanation": "Özne ve eylemden etkilenen kişiler aynı olduğunda çoğul dönüşlü zamir gerekir."
+  },
+  {
+    "id": 66,
+    "category": "Dil bilgisi",
+    "question": "The guests for _____ we reserved these seats have arrived.",
+    "options": [
+      "that",
+      "who",
+      "whom",
+      "whose"
+    ],
+    "answer": "C",
+    "translation": "ilgili kişi",
+    "promptTr": "Bu koltukları ayırdığımız konuklar geldi.",
+    "explanation": "Bir edattan hemen sonra kişiye gönderme yapan resmî nesne zamiri whom olur."
+  },
+  {
+    "id": 67,
+    "category": "Dil bilgisi",
+    "question": "The tutor spoke slowly _____ the beginners could follow.",
+    "options": [
+      "despite",
+      "because of",
+      "so that",
+      "in order to"
+    ],
+    "answer": "C",
+    "translation": "… için",
+    "promptTr": "Öğretmen yeni başlayanlar takip edebilsin diye yavaş konuştu.",
+    "explanation": "Amaç bildiren bölümün kendi öznesi ve kip fiili vardır. So that bu yapıyı bağlar."
+  },
+  {
+    "id": 68,
+    "category": "Dil bilgisi",
+    "question": "He finished the race _____ his ankle hurt.",
+    "options": [
+      "during",
+      "although",
+      "because of",
+      "despite"
+    ],
+    "answer": "B",
+    "translation": "… rağmen",
+    "promptTr": "Ayak bileği ağrımasına rağmen yarışı bitirdi.",
+    "explanation": "Ardından özne ve çekimli fiil gelen zıtlık cümlesini although bağlar."
+  },
+  {
+    "id": 69,
+    "category": "Dil bilgisi",
+    "question": "How _____ traffic do you expect after midnight?",
+    "options": [
+      "several",
+      "many",
+      "much",
+      "few"
+    ],
+    "answer": "C",
+    "translation": "ne kadar",
+    "promptTr": "Gece yarısından sonra ne kadar trafik bekliyorsunuz?",
+    "explanation": "How much sayılamayan bir miktarı sorar."
+  },
+  {
+    "id": 70,
+    "category": "Dil bilgisi",
+    "question": "The essay must be submitted _____ Friday at the latest.",
+    "options": [
+      "during",
+      "since",
+      "by",
+      "until"
+    ],
+    "answer": "C",
+    "translation": "en geç",
+    "promptTr": "Makale en geç cuma teslim edilmelidir.",
+    "explanation": "Tamamlanması gereken iş için son sınırı by belirtir. Until bir durumun devamını anlatır."
+  },
+  {
+    "id": 71,
+    "category": "Dil bilgisi",
+    "question": "Leave a note _____ I can find the entrance.",
+    "options": [
+      "despite",
+      "so that",
+      "in order to",
+      "because of"
+    ],
+    "answer": "B",
+    "translation": "… için",
+    "promptTr": "Girişi bulabilmem için not bırak.",
+    "explanation": "Amaç bildiren bölümün kendi öznesi ve kip fiili vardır. So that bu yapıyı bağlar."
+  },
+  {
+    "id": 72,
+    "category": "Dil bilgisi",
+    "question": "You must _____ the original document here.",
+    "options": [
+      "leaving",
+      "left",
+      "to leave",
+      "leave"
+    ],
+    "answer": "D",
+    "translation": "ayrılmak veya bırakmak",
+    "promptTr": "Belgenin aslını burada bırakmalısınız.",
+    "explanation": "Buradaki yapı ikinci fiilin yalın biçimini gerektirir."
+  },
+  {
+    "id": 73,
+    "category": "Dil bilgisi",
+    "question": "Both of my cousins _____ lived abroad since childhood.",
+    "options": [
+      "was",
+      "have",
+      "has",
+      "is"
+    ],
+    "answer": "B",
+    "translation": "… yaptılar",
+    "promptTr": "Kuzenlerimin ikisi de çocukluktan beri yurt dışında yaşıyor.",
+    "explanation": "Çoğul özneyle bugüne kadarki deneyim veya değişim have ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 74,
+    "category": "Dil bilgisi",
+    "question": "The jury finally agreed _____ a winner after hours of debate.",
+    "options": [
+      "of",
+      "from",
+      "on",
+      "at"
+    ],
+    "answer": "C",
+    "translation": "üzerinde veya -e bağlı",
+    "promptTr": "Jüri saatler süren tartışmadan sonra bir kazanan üzerinde anlaştı.",
+    "explanation": "Bu kullanımda fiil ya da sıfat on edatıyla tamamlanır."
+  },
+  {
+    "id": 75,
+    "category": "Dil bilgisi",
+    "question": "All exhibits must _____ returned to their owners.",
+    "options": [
+      "been",
+      "are",
+      "be",
+      "being"
+    ],
+    "answer": "C",
+    "translation": "edilgen yapı",
+    "promptTr": "Tüm eserler sahiplerine iade edilmelidir.",
+    "explanation": "Kip fiilinden sonra edilgenlik be ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 76,
+    "category": "Dil bilgisi",
+    "question": "People _____ arrive early may watch the rehearsal.",
+    "options": [
+      "whom",
+      "which",
+      "whose",
+      "who"
+    ],
+    "answer": "D",
+    "translation": "… yapan kişi",
+    "promptTr": "Erken gelenler provayı izleyebilir.",
+    "explanation": "Ardından gelen fiilin öznesi bir kişidir. Bu görevi who üstlenir."
+  },
+  {
+    "id": 77,
+    "category": "Dil bilgisi",
+    "question": "These seeds should _____ planted in early spring.",
+    "options": [
+      "being",
+      "be",
+      "been",
+      "are"
+    ],
+    "answer": "B",
+    "translation": "edilgen yapı",
+    "promptTr": "Bu tohumlar ilkbaharın başında ekilmelidir.",
+    "explanation": "Kip fiilinden sonra edilgenlik be ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 78,
+    "category": "Dil bilgisi",
+    "question": "My cousin works as _____ European tour guide.  (Ø = no article)",
+    "options": [
+      "a",
+      "many",
+      "an",
+      "Ø"
+    ],
+    "answer": "A",
+    "translation": "bir",
+    "promptTr": "Kuzenim Avrupa turlarında rehber olarak çalışıyor.",
+    "explanation": "Ünsüz sesle başlayan tekil belirsiz isim a alır. Yazılıştan çok okunuşa bakın."
+  },
+  {
+    "id": 79,
+    "category": "Dil bilgisi",
+    "question": "How _____ pairs of socks did you pack?",
+    "options": [
+      "every",
+      "little",
+      "many",
+      "much"
+    ],
+    "answer": "C",
+    "translation": "kaç tane",
+    "promptTr": "Kaç çift çorap koydun?",
+    "explanation": "How many çoğul sayılabilir birimlerin sayısını sorar."
+  },
+  {
+    "id": 80,
+    "category": "Dil bilgisi",
+    "question": "The visitors thanked us _____ showing them around.",
+    "options": [
+      "on",
+      "of",
+      "at",
+      "for"
+    ],
+    "answer": "D",
+    "translation": "için",
+    "promptTr": "Ziyaretçiler etrafı gezdirdiğimiz için bize teşekkür etti.",
+    "explanation": "Önceki ifade for ile amaç, gerekçe veya karşılık bildirir."
+  },
+  {
+    "id": 81,
+    "category": "Dil bilgisi",
+    "question": "Are you aware _____ the change in policy?",
+    "options": [
+      "to",
+      "of",
+      "at",
+      "with"
+    ],
+    "answer": "B",
+    "translation": "-den veya -in",
+    "promptTr": "Politika değişikliğinden haberdar mısınız?",
+    "explanation": "Önceki sıfat ya da isim of ile bir bütün oluşturur."
+  },
+  {
+    "id": 82,
+    "category": "Dil bilgisi",
+    "question": "The couple invested _____ a small vineyard.",
+    "options": [
+      "to",
+      "in",
+      "at",
+      "of"
+    ],
+    "answer": "B",
+    "translation": "içinde veya konusunda",
+    "promptTr": "Çift küçük bir üzüm bağına yatırım yaptı.",
+    "explanation": "Buradaki kalıp isim ya da fiil grubunu in edatıyla bağlar."
+  },
+  {
+    "id": 83,
+    "category": "Dil bilgisi",
+    "question": "We debated _____ or not to invite the press.",
+    "options": [
+      "how",
+      "what",
+      "whether",
+      "that"
+    ],
+    "answer": "C",
+    "translation": "… olup olmadığı",
+    "promptTr": "Basını davet edip etmemeyi tartıştık.",
+    "explanation": "Or not ile iki olasılık arasında karar veya belirsizlik anlatılır."
+  },
+  {
+    "id": 84,
+    "category": "Dil bilgisi",
+    "question": "In this exercise, _____ of the six players has a different role.",
+    "options": [
+      "all",
+      "each",
+      "both",
+      "every"
+    ],
+    "answer": "B",
+    "translation": "her biri",
+    "promptTr": "Bu alıştırmada altı oyuncunun her birinin farklı bir rolü var.",
+    "explanation": "Of sonrasında çoğul grup olsa da tekil yüklem her bir üyenin ayrı ele alındığını gösterir."
+  },
+  {
+    "id": 85,
+    "category": "Dil bilgisi",
+    "question": "What _____ extraordinary coincidence!  (Ø = no article)",
+    "options": [
+      "Ø",
+      "an",
+      "a",
+      "some of"
+    ],
+    "answer": "B",
+    "translation": "bir",
+    "promptTr": "Ne sıra dışı bir tesadüf!",
+    "explanation": "İlk kez sözü edilen tekil isim ünlü bir sesle başladığında an kullanılır."
+  },
+  {
+    "id": 86,
+    "category": "Dil bilgisi",
+    "question": "We need _____ one-way ticket of some kind.  (Ø = no article)",
+    "options": [
+      "an",
+      "Ø",
+      "many",
+      "a"
+    ],
+    "answer": "D",
+    "translation": "bir",
+    "promptTr": "Bir çeşit tek yön bilete ihtiyacımız var.",
+    "explanation": "Ünsüz sesle başlayan tekil belirsiz isim a alır. Yazılıştan çok okunuşa bakın."
+  },
+  {
+    "id": 87,
+    "category": "Dil bilgisi",
+    "question": "At nine last night the baby _____ still crying.",
+    "options": [
+      "is",
+      "was",
+      "has",
+      "were"
+    ],
+    "answer": "B",
+    "translation": "… yapıyordu",
+    "promptTr": "Dün gece saat dokuzda bebek hâlâ ağlıyordu.",
+    "explanation": "Geçmişte belirli bir anda süren eylem tekil özneyle was ve -ing alır."
+  },
+  {
+    "id": 88,
+    "category": "Dil bilgisi",
+    "question": "The waiting room was crowded _____ reporters.",
+    "options": [
+      "at",
+      "of",
+      "with",
+      "to"
+    ],
+    "answer": "C",
+    "translation": "ile",
+    "promptTr": "Bekleme salonu muhabirlerle doluydu.",
+    "explanation": "Önceki sözcük with edatıyla ilişki kurar."
+  },
+  {
+    "id": 89,
+    "category": "Dil bilgisi",
+    "question": "I finally managed _____ the online discussion.",
+    "options": [
+      "join",
+      "joined",
+      "to join",
+      "joining"
+    ],
+    "answer": "C",
+    "translation": "katılmak",
+    "promptTr": "Sonunda çevrim içi tartışmaya katılmayı başardım.",
+    "explanation": "Önceki fiil bu anlamda to ile mastar alır."
+  },
+  {
+    "id": 90,
+    "category": "Dil bilgisi",
+    "question": "The opera was _____ by a teenager.",
+    "options": [
+      "written",
+      "writing",
+      "wrote",
+      "write"
+    ],
+    "answer": "A",
+    "translation": "yazılan veya yazılmış",
+    "promptTr": "Operayı bir genç yazdı.",
+    "explanation": "Write fiilinin üçüncü biçimi written olur. Burada edilgenlik veya tamamlanmış eylem bildirir."
+  },
+  {
+    "id": 91,
+    "category": "Dil bilgisi",
+    "question": "The nurse _____ answered my call sounded tired.",
+    "options": [
+      "whom",
+      "which",
+      "whose",
+      "who"
+    ],
+    "answer": "D",
+    "translation": "… yapan kişi",
+    "promptTr": "Telefonuma yanıt veren hemşirenin sesi yorgun geliyordu.",
+    "explanation": "Ardından gelen fiilin öznesi bir kişidir. Bu görevi who üstlenir."
+  },
+  {
+    "id": 92,
+    "category": "Dil bilgisi",
+    "question": "I met a novelist _____ books have won several awards.",
+    "options": [
+      "whom",
+      "who",
+      "whose",
+      "which"
+    ],
+    "answer": "C",
+    "translation": "… olan, …-in",
+    "promptTr": "Kitapları birçok ödül kazanan bir romancıyla tanıştım.",
+    "explanation": "Boşluktan sonraki isim önceki kişiye veya kuruluşa aittir. İyelik için whose gerekir."
+  },
+  {
+    "id": 93,
+    "category": "Dil bilgisi",
+    "question": "He accepted the offer _____ having serious doubts.",
+    "options": [
+      "although",
+      "even though",
+      "despite",
+      "whereas"
+    ],
+    "answer": "C",
+    "translation": "… rağmen",
+    "promptTr": "Ciddi kuşkularına rağmen teklifi kabul etti.",
+    "explanation": "Zıtlık bildiren isim grubu veya -ing biçimi doğrudan despite ile bağlanır."
+  },
+  {
+    "id": 94,
+    "category": "Dil bilgisi",
+    "question": "I would sooner _____ now than miss the last tram.",
+    "options": [
+      "left",
+      "leave",
+      "leaving",
+      "to leave"
+    ],
+    "answer": "B",
+    "translation": "ayrılmak veya bırakmak",
+    "promptTr": "Son tramvayı kaçırmaktansa şimdi çıkmayı tercih ederim.",
+    "explanation": "Buradaki yapı ikinci fiilin yalın biçimini gerektirir."
+  },
+  {
+    "id": 95,
+    "category": "Dil bilgisi",
+    "question": "There is no easy solution _____ this puzzle.",
+    "options": [
+      "for",
+      "with",
+      "to",
+      "at"
+    ],
+    "answer": "C",
+    "translation": "-e, -a",
+    "promptTr": "Bu bulmacanın kolay bir çözümü yok.",
+    "explanation": "Buradaki to bir edattır. Ardından isim veya -ing biçimi gelebilir."
+  },
+  {
+    "id": 96,
+    "category": "Dil bilgisi",
+    "question": "The price of fresh berries _____ doubled since January.",
+    "options": [
+      "have",
+      "has",
+      "was",
+      "is"
+    ],
+    "answer": "B",
+    "translation": "… yaptı, … oldu",
+    "promptTr": "Taze orman meyvelerinin fiyatı ocaktan beri iki katına çıktı.",
+    "explanation": "Tekil özneyle geçmişten bugüne uzanan tamamlanmış eylem has ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 97,
+    "category": "Dil bilgisi",
+    "question": "They charge ten pounds _____ week for storage.  (Ø = no article)",
+    "options": [
+      "a",
+      "many",
+      "Ø",
+      "an"
+    ],
+    "answer": "A",
+    "translation": "bir",
+    "promptTr": "Depolama için haftada on sterlin alıyorlar.",
+    "explanation": "Ünsüz sesle başlayan tekil belirsiz isim a alır. Yazılıştan çok okunuşa bakın."
+  },
+  {
+    "id": 98,
+    "category": "Dil bilgisi",
+    "question": "Very _____ islands in the region have permanent residents.",
+    "options": [
+      "every",
+      "few",
+      "much",
+      "little"
+    ],
+    "answer": "B",
+    "translation": "çok az sayıda",
+    "promptTr": "Bölgedeki çok az adada sürekli yaşayan insanlar var.",
+    "explanation": "Very few sonrasında sayılabilir çoğul isim gerekir."
+  },
+  {
+    "id": 99,
+    "category": "Dil bilgisi",
+    "question": "Your cabin has a balcony, but _____ has a larger kitchen.",
+    "options": [
+      "us",
+      "ours",
+      "ourselves",
+      "our"
+    ],
+    "answer": "B",
+    "translation": "bizimki",
+    "promptTr": "Sizin kulübenizin balkonu var ama bizimkinin mutfağı daha büyük.",
+    "explanation": "Our ardından isim ister. Ours isim grubunun tamamının yerini alır."
+  },
+  {
+    "id": 100,
+    "category": "Dil bilgisi",
+    "question": "The committee must decide _____ or not to fund the trip.",
+    "options": [
+      "whether",
+      "that",
+      "how",
+      "what"
+    ],
+    "answer": "A",
+    "translation": "… olup olmadığı",
+    "promptTr": "Kurul geziye kaynak sağlayıp sağlamayacağına karar vermeli.",
+    "explanation": "Or not ile iki olasılık arasında karar veya belirsizlik anlatılır."
+  },
+  {
+    "id": 101,
+    "category": "Dil bilgisi",
+    "question": "Our greenhouse is twice as wide _____ theirs.",
+    "options": [
+      "that",
+      "than",
+      "as",
+      "like"
+    ],
+    "answer": "C",
+    "translation": "kadar",
+    "promptTr": "Seramız onlarınkinin iki katı genişliğinde.",
+    "explanation": "Eşitlik karşılaştırmasında as ve sıfat ya da zarf sonrasında ikinci as gelir."
+  },
+  {
+    "id": 102,
+    "category": "Dil bilgisi",
+    "question": "Until I met her last winter, I _____ never heard her voice.",
+    "options": [
+      "has",
+      "have",
+      "will",
+      "had"
+    ],
+    "answer": "D",
+    "translation": "… yapmıştı",
+    "promptTr": "Geçen kış onunla tanışana kadar sesini hiç duymamıştım.",
+    "explanation": "Geçmişteki bir andan daha önce biten eylem için past perfect gerekir."
+  },
+  {
+    "id": 103,
+    "category": "Dil bilgisi",
+    "question": "If the wind had shifted, we _____ seen the smoke from our tent.",
+    "options": [
+      "will have",
+      "would have",
+      "had",
+      "would"
+    ],
+    "answer": "B",
+    "translation": "… yapmış olurdu",
+    "promptTr": "Rüzgâr yön değiştirseydi dumanı çadırımızdan görürdük.",
+    "explanation": "Geçmişte gerçekleşmeyen koşulun sonucu would have ve üçüncü biçimle kurulur."
+  },
+  {
+    "id": 104,
+    "category": "Dil bilgisi",
+    "question": "At no point _____ the witness change her story yesterday.",
+    "options": [
+      "had",
+      "was",
+      "has",
+      "did"
+    ],
+    "answer": "D",
+    "translation": "geçmiş zaman yardımcı fiili",
+    "promptTr": "Tanık dün hiçbir aşamada ifadesini değiştirmedi.",
+    "explanation": "Başa alınan sınırlayıcı ifadeden sonra geçmiş zamanda devrik yapı did ve yalın fiille kurulur."
+  },
+  {
+    "id": 105,
+    "category": "Dil bilgisi",
+    "question": "We found a quiet corner _____ the twins could sleep.",
+    "options": [
+      "whose",
+      "which",
+      "where",
+      "whom"
+    ],
+    "answer": "C",
+    "translation": "… yer",
+    "promptTr": "İkizlerin uyuyabileceği sessiz bir köşe bulduk.",
+    "explanation": "Yan cümlede özne ve yüklem tamamdır. Yer bilgisini where sağlar."
+  },
+  {
+    "id": 106,
+    "category": "Dil bilgisi",
+    "question": "This village benefits _____ a mild climate.",
+    "options": [
+      "of",
+      "from",
+      "at",
+      "for"
+    ],
+    "answer": "B",
+    "translation": "-den, -dan",
+    "promptTr": "Bu köy ılıman iklimden yararlanıyor.",
+    "explanation": "Ayrılma, korunma ya da kaynak ilişkisi from ile kurulur."
+  },
+  {
+    "id": 107,
+    "category": "Dil bilgisi",
+    "question": "After the first lap she decided to swim _____ lap.",
+    "options": [
+      "others",
+      "the others",
+      "other",
+      "another"
+    ],
+    "answer": "D",
+    "translation": "bir tane daha",
+    "promptTr": "İlk turdan sonra bir tur daha yüzmeye karar verdi.",
+    "explanation": "Ek bir tekil sayılabilir isim için another kullanılır."
+  },
+  {
+    "id": 108,
+    "category": "Dil bilgisi",
+    "question": "The charity _____ founder retired in May is seeking a director.",
+    "options": [
+      "whom",
+      "who",
+      "which",
+      "whose"
+    ],
+    "answer": "D",
+    "translation": "… olan, …-in",
+    "promptTr": "Kurucusu mayısta emekli olan hayır kurumu müdür arıyor.",
+    "explanation": "Boşluktan sonraki isim önceki kişiye veya kuruluşa aittir. İyelik için whose gerekir."
+  },
+  {
+    "id": 109,
+    "category": "Dil bilgisi",
+    "question": "My brother _____ painting the fence when the storm began yesterday.",
+    "options": [
+      "was",
+      "were",
+      "is",
+      "has"
+    ],
+    "answer": "A",
+    "translation": "… yapıyordu",
+    "promptTr": "Dün fırtına başladığında kardeşim çiti boyuyordu.",
+    "explanation": "Geçmişte belirli bir anda süren eylem tekil özneyle was ve -ing alır."
+  },
+  {
+    "id": 110,
+    "category": "Dil bilgisi",
+    "question": "Please return the keys _____ noon tomorrow at the latest.",
+    "options": [
+      "since",
+      "during",
+      "until",
+      "by"
+    ],
+    "answer": "D",
+    "translation": "en geç",
+    "promptTr": "Anahtarları en geç yarın öğlen iade edin.",
+    "explanation": "Tamamlanması gereken iş için son sınırı by belirtir. Until bir durumun devamını anlatır."
+  },
+  {
+    "id": 111,
+    "category": "Dil bilgisi",
+    "question": "The coins date _____ the early Roman period.",
+    "options": [
+      "of",
+      "for",
+      "at",
+      "from"
+    ],
+    "answer": "D",
+    "translation": "-den, -dan",
+    "promptTr": "Sikkeler erken Roma döneminden kalma.",
+    "explanation": "Ayrılma, korunma ya da kaynak ilişkisi from ile kurulur."
+  },
+  {
+    "id": 112,
+    "category": "Dil bilgisi",
+    "question": "The match continued _____ the thick fog.",
+    "options": [
+      "despite",
+      "whereas",
+      "even though",
+      "although"
+    ],
+    "answer": "A",
+    "translation": "… rağmen",
+    "promptTr": "Yoğun sise rağmen karşılaşma devam etti.",
+    "explanation": "Zıtlık bildiren isim grubu veya -ing biçimi doğrudan despite ile bağlanır."
+  },
+  {
+    "id": 113,
+    "category": "Dil bilgisi",
+    "question": "All runners must have crossed the line _____ sunset to qualify.",
+    "options": [
+      "since",
+      "until",
+      "during",
+      "by"
+    ],
+    "answer": "D",
+    "translation": "en geç",
+    "promptTr": "Koşucuların hak kazanmak için gün batımına kadar çizgiyi geçmiş olmaları gerekir.",
+    "explanation": "Tamamlanması gereken iş için son sınırı by belirtir. Until bir durumun devamını anlatır."
+  },
+  {
+    "id": 114,
+    "category": "Dil bilgisi",
+    "question": "The missing pages have finally _____ located by the archivist.",
+    "options": [
+      "was",
+      "be",
+      "been",
+      "being"
+    ],
+    "answer": "C",
+    "translation": "edilgen yapı",
+    "promptTr": "Arşivci sonunda kayıp sayfaları buldu.",
+    "explanation": "Have veya has sonrasında edilgen yapı için been ve üçüncü biçim kullanılır."
+  },
+  {
+    "id": 115,
+    "category": "Dil bilgisi",
+    "question": "I recognized her _____ we had never met in person.",
+    "options": [
+      "although",
+      "because of",
+      "during",
+      "despite"
+    ],
+    "answer": "A",
+    "translation": "… rağmen",
+    "promptTr": "Yüz yüze hiç tanışmamış olmamıza rağmen onu tanıdım.",
+    "explanation": "Ardından özne ve çekimli fiil gelen zıtlık cümlesini although bağlar."
+  },
+  {
+    "id": 116,
+    "category": "Dil bilgisi",
+    "question": "The wings of an eagle are broader than _____ of a falcon.",
+    "options": [
+      "it",
+      "those",
+      "this",
+      "that"
+    ],
+    "answer": "B",
+    "translation": "… olanlar",
+    "promptTr": "Kartalın kanatları şahinkinden daha geniştir.",
+    "explanation": "Karşılaştırmada tekrar edilmeyen çoğul ismi those karşılar."
+  },
+  {
+    "id": 117,
+    "category": "Dil bilgisi",
+    "question": "My duties resemble _____ of a stage manager.",
+    "options": [
+      "it",
+      "this",
+      "those",
+      "that"
+    ],
+    "answer": "C",
+    "translation": "… olanlar",
+    "promptTr": "Görevlerim bir sahne amirininkilere benziyor.",
+    "explanation": "Karşılaştırmada tekrar edilmeyen çoğul ismi those karşılar."
+  },
+  {
+    "id": 118,
+    "category": "Dil bilgisi",
+    "question": "The damage can still _____ repaired without replacing the frame.",
+    "options": [
+      "being",
+      "been",
+      "are",
+      "be"
+    ],
+    "answer": "D",
+    "translation": "edilgen yapı",
+    "promptTr": "Hasar hâlâ çerçeveyi değiştirmeden onarılabilir.",
+    "explanation": "Kip fiilinden sonra edilgenlik be ve fiilin üçüncü biçimiyle kurulur."
+  },
+  {
+    "id": 119,
+    "category": "Dil bilgisi",
+    "question": "In general, _____ patience matters more than speed in pottery.  (Ø = no article)",
+    "options": [
+      "an",
+      "every",
+      "Ø",
+      "a"
+    ],
+    "answer": "C",
+    "translation": "artikelsiz kullanım",
+    "promptTr": "Çömlekçilikte genel olarak sabır hızdan önemlidir.",
+    "explanation": "Genel kavramlar ve kalıplaşmış günlük faaliyetler burada artikelsiz kullanılır."
+  },
+  {
+    "id": 120,
+    "category": "Dil bilgisi",
+    "question": "Will the paint have dried _____ the time they arrive?",
+    "options": [
+      "by",
+      "during",
+      "until",
+      "since"
+    ],
+    "answer": "A",
+    "translation": "en geç",
+    "promptTr": "Onlar geldiğinde boya kurumuş olacak mı?",
+    "explanation": "Tamamlanması gereken iş için son sınırı by belirtir. Until bir durumun devamını anlatır."
+  },
+  {
+    "id": 121,
+    "category": "Dil bilgisi",
+    "question": "We discovered in 2010 that the river _____ changed course a century earlier.",
+    "options": [
+      "has",
+      "will",
+      "have",
+      "had"
+    ],
+    "answer": "D",
+    "translation": "… yapmıştı",
+    "promptTr": "2010’da nehrin yüz yıl önce yatak değiştirdiğini öğrendik.",
+    "explanation": "Geçmişteki bir andan daha önce biten eylem için past perfect gerekir."
+  },
+  {
+    "id": 122,
+    "category": "Dil bilgisi",
+    "question": "We rely _____ volunteers to translate the letters.",
+    "options": [
+      "from",
+      "of",
+      "on",
+      "at"
+    ],
+    "answer": "C",
+    "translation": "üzerinde veya -e bağlı",
+    "promptTr": "Mektupları çevirmek için gönüllülere güveniyoruz.",
+    "explanation": "Bu kullanımda fiil ya da sıfat on edatıyla tamamlanır."
+  },
+  {
+    "id": 123,
+    "category": "Dil bilgisi",
+    "question": "At dawn last Sunday we _____ still searching for the campsite.",
+    "options": [
+      "has",
+      "were",
+      "was",
+      "are"
+    ],
+    "answer": "B",
+    "translation": "… yapıyorlardı",
+    "promptTr": "Geçen pazar şafakta hâlâ kamp alanını arıyorduk.",
+    "explanation": "Geçmişte devam eden eylem çoğul özne ile were ve -ing alır."
+  },
+  {
+    "id": 124,
+    "category": "Dil bilgisi",
+    "question": "The host asked the guests _____ in the courtyard.",
+    "options": [
+      "to wait",
+      "waited",
+      "waiting",
+      "wait"
+    ],
+    "answer": "A",
+    "translation": "beklemek",
+    "promptTr": "Ev sahibi konuklardan avluda beklemelerini istedi.",
+    "explanation": "Bir kişiden bir şey yapması istendiğinde bu fiiller nesne ve to ile mastar alır."
+  },
+  {
+    "id": 125,
+    "category": "Dil bilgisi",
+    "question": "The committee consists _____ seven elected members.",
+    "options": [
+      "with",
+      "of",
+      "at",
+      "to"
+    ],
+    "answer": "B",
+    "translation": "-den veya -in",
+    "promptTr": "Komite seçilmiş yedi üyeden oluşur.",
+    "explanation": "Önceki sıfat ya da isim of ile bir bütün oluşturur."
+  },
+  {
+    "id": 126,
+    "category": "Dil bilgisi",
+    "question": "Anyone _____ finds a wallet should notify reception.",
+    "options": [
+      "who",
+      "whom",
+      "which",
+      "whose"
+    ],
+    "answer": "A",
+    "translation": "… yapan kişi",
+    "promptTr": "Cüzdan bulan herkes resepsiyona haber vermelidir.",
+    "explanation": "Ardından gelen fiilin öznesi bir kişidir. Bu görevi who üstlenir."
+  },
+  {
+    "id": 127,
+    "category": "Dil bilgisi",
+    "question": "Only then _____ I realize what the message meant.",
+    "options": [
+      "has",
+      "did",
+      "was",
+      "had"
+    ],
+    "answer": "B",
+    "translation": "geçmiş zaman yardımcı fiili",
+    "promptTr": "Mesajın anlamını ancak o zaman anladım.",
+    "explanation": "Başa alınan sınırlayıcı ifadeden sonra geçmiş zamanda devrik yapı did ve yalın fiille kurulur."
+  },
+  {
+    "id": 128,
+    "category": "Dil bilgisi",
+    "question": "The choir sang as softly _____ possible.",
+    "options": [
+      "that",
+      "than",
+      "like",
+      "as"
+    ],
+    "answer": "D",
+    "translation": "kadar",
+    "promptTr": "Koro olabildiğince hafif sesle söyledi.",
+    "explanation": "Eşitlik karşılaştırmasında as ve sıfat ya da zarf sonrasında ikinci as gelir."
+  },
+  {
+    "id": 129,
+    "category": "Dil bilgisi",
+    "question": "We applied _____ a permit to film in the park.",
+    "options": [
+      "at",
+      "for",
+      "on",
+      "of"
+    ],
+    "answer": "B",
+    "translation": "için",
+    "promptTr": "Parkta çekim izni için başvurduk.",
+    "explanation": "Önceki ifade for ile amaç, gerekçe veya karşılık bildirir."
+  },
+  {
+    "id": 130,
+    "category": "Dil bilgisi",
+    "question": "We interviewed musicians _____ careers began on the street.",
+    "options": [
+      "who",
+      "whose",
+      "which",
+      "whom"
+    ],
+    "answer": "B",
+    "translation": "… olan, …-in",
+    "promptTr": "Kariyerleri sokakta başlayan müzisyenlerle görüştük.",
+    "explanation": "Boşluktan sonraki isim önceki kişiye veya kuruluşa aittir. İyelik için whose gerekir."
+  },
+  {
+    "id": 131,
+    "category": "Dil bilgisi",
+    "question": "The original manuscript contains very _____ corrections.",
+    "options": [
+      "much",
+      "every",
+      "few",
+      "little"
+    ],
+    "answer": "C",
+    "translation": "çok az sayıda",
+    "promptTr": "Özgün el yazmasında çok az düzeltme var.",
+    "explanation": "Very few sonrasında sayılabilir çoğul isim gerekir."
+  },
+  {
+    "id": 132,
+    "category": "Dil bilgisi",
+    "question": "She denied _____ the missing envelope.",
+    "options": [
+      "take",
+      "taken",
+      "taking",
+      "to take"
+    ],
+    "answer": "C",
+    "translation": "almak veya yapmak",
+    "promptTr": "Kayıp zarfı aldığını reddetti.",
+    "explanation": "Bu fiil veya edat sonrasında eylem -ing biçiminde kullanılır."
+  },
+  {
+    "id": 133,
+    "category": "Dil bilgisi",
+    "question": "I had trouble dealing _____ the sudden attention.",
+    "options": [
+      "to",
+      "with",
+      "at",
+      "of"
+    ],
+    "answer": "B",
+    "translation": "ile",
+    "promptTr": "Birdenbire ilgi odağı olmakla baş etmekte zorlandım.",
+    "explanation": "Önceki sözcük with edatıyla ilişki kurar."
+  },
+  {
+    "id": 134,
+    "category": "Dil bilgisi",
+    "question": "How _____ slices of bread did you toast?",
+    "options": [
+      "much",
+      "every",
+      "many",
+      "little"
+    ],
+    "answer": "C",
+    "translation": "kaç tane",
+    "promptTr": "Kaç dilim ekmek kızarttın?",
+    "explanation": "How many çoğul sayılabilir birimlerin sayısını sorar."
+  },
+  {
+    "id": 135,
+    "category": "Dil bilgisi",
+    "question": "By April she had _____ the entire novel.",
+    "options": [
+      "wrote",
+      "writing",
+      "written",
+      "write"
+    ],
+    "answer": "C",
+    "translation": "yazılan veya yazılmış",
+    "promptTr": "Nisana kadar romanın tamamını yazmıştı.",
+    "explanation": "Write fiilinin üçüncü biçimi written olur. Burada edilgenlik veya tamamlanmış eylem bildirir."
+  },
+  {
+    "id": 136,
+    "category": "Dil bilgisi",
+    "question": "His bicycle, _____ he built himself, weighs very little.",
+    "options": [
+      "which",
+      "that",
+      "whom",
+      "what"
+    ],
+    "answer": "A",
+    "translation": "… olan veya bu durum",
+    "promptTr": "Kendi yaptığı bisiklet çok hafif.",
+    "explanation": "Virgülle ayrılan açıklamada cansız bir varlığa ya da önceki olayın tamamına which ile dönülür."
+  },
+  {
+    "id": 137,
+    "category": "Dil bilgisi",
+    "question": "The children enjoy _____ turns reading aloud.",
+    "options": [
+      "taken",
+      "take",
+      "taking",
+      "to take"
+    ],
+    "answer": "C",
+    "translation": "almak veya yapmak",
+    "promptTr": "Çocuklar sırayla sesli okumaktan hoşlanıyorlar.",
+    "explanation": "Bu fiil veya edat sonrasında eylem -ing biçiminde kullanılır."
+  },
+  {
+    "id": 138,
+    "category": "Dil bilgisi",
+    "question": "You cannot enter the contest _____ you register first.",
+    "options": [
+      "so that",
+      "as if",
+      "unless",
+      "whereas"
+    ],
+    "answer": "C",
+    "translation": "… olmadıkça",
+    "promptTr": "Önce kayıt yaptırmazsan yarışmaya katılamazsın.",
+    "explanation": "Unless gerçekleşmesi gereken koşulun yokluğunu ifade eder."
+  },
+  {
+    "id": 139,
+    "category": "Dil bilgisi",
+    "question": "The hall was _____ crowded that we had to stand.",
+    "options": [
+      "too",
+      "enough",
+      "such",
+      "so"
+    ],
+    "answer": "D",
+    "translation": "o kadar",
+    "promptTr": "Salon o kadar kalabalıktı ki ayakta kalmak zorunda kaldık.",
+    "explanation": "Sıfat veya zarfın ardından sonuç bildiren that geldiğinde so kullanılır."
+  },
+  {
+    "id": 140,
+    "category": "Dil bilgisi",
+    "question": "How _____ flour should I add to the dough?",
+    "options": [
+      "much",
+      "many",
+      "several",
+      "few"
+    ],
+    "answer": "A",
+    "translation": "ne kadar",
+    "promptTr": "Hamura ne kadar un eklemeliyim?",
+    "explanation": "How much sayılamayan bir miktarı sorar."
+  },
+  {
+    "id": 141,
+    "category": "Dil bilgisi",
+    "question": "In the catalog, _____ of the nine entries has one photograph.",
+    "options": [
+      "every",
+      "both",
+      "all",
+      "each"
+    ],
+    "answer": "D",
+    "translation": "her biri",
+    "promptTr": "Dokuz başvurunun her birine tam bir fotoğraf eşlik ediyor.",
+    "explanation": "Of sonrasında çoğul grup olsa da tekil yüklem her bir üyenin ayrı ele alındığını gösterir."
+  },
+  {
+    "id": 142,
+    "category": "Dil bilgisi",
+    "question": "How _____ patience does training a horse require?",
+    "options": [
+      "many",
+      "much",
+      "few",
+      "several"
+    ],
+    "answer": "B",
+    "translation": "ne kadar",
+    "promptTr": "Bir atı eğitmek ne kadar sabır gerektirir?",
+    "explanation": "How much sayılamayan bir miktarı sorar."
+  },
+  {
+    "id": 143,
+    "category": "Dil bilgisi",
+    "question": "The second puzzle was not as difficult _____ I had feared.",
+    "options": [
+      "than",
+      "like",
+      "as",
+      "that"
+    ],
+    "answer": "C",
+    "translation": "kadar",
+    "promptTr": "İkinci bulmaca korktuğum kadar zor değildi.",
+    "explanation": "Eşitlik karşılaştırmasında as ve sıfat ya da zarf sonrasında ikinci as gelir."
+  },
+  {
+    "id": 144,
+    "category": "Dil bilgisi",
+    "question": "Under the new rules, _____ of the twelve teams receives a grant.",
+    "options": [
+      "each",
+      "every",
+      "both",
+      "all"
+    ],
+    "answer": "A",
+    "translation": "her biri",
+    "promptTr": "Yeni kurallara göre on iki takımın her biri hibe alıyor.",
+    "explanation": "Of sonrasında çoğul grup olsa da tekil yüklem her bir üyenin ayrı ele alındığını gösterir."
+  },
+  {
+    "id": 145,
+    "category": "Dil bilgisi",
+    "question": "Have you considered _____ a course in ceramics?",
+    "options": [
+      "taking",
+      "taken",
+      "to take",
+      "take"
+    ],
+    "answer": "A",
+    "translation": "almak veya yapmak",
+    "promptTr": "Seramik kursuna gitmeyi düşündün mü?",
+    "explanation": "Bu fiil veya edat sonrasında eylem -ing biçiminde kullanılır."
+  },
+  {
+    "id": 146,
+    "category": "Dil bilgisi",
+    "question": "Only after sunset _____ the bats emerge yesterday.",
+    "options": [
+      "was",
+      "has",
+      "had",
+      "did"
+    ],
+    "answer": "D",
+    "translation": "geçmiş zaman yardımcı fiili",
+    "promptTr": "Dün yarasalar ancak gün batımından sonra ortaya çıktı.",
+    "explanation": "Başa alınan sınırlayıcı ifadeden sonra geçmiş zamanda devrik yapı did ve yalın fiille kurulur."
+  },
+  {
+    "id": 147,
+    "category": "Dil bilgisi",
+    "question": "If I had known about the strike, I _____ taken the ferry yesterday.",
+    "options": [
+      "had",
+      "would",
+      "would have",
+      "will have"
+    ],
+    "answer": "C",
+    "translation": "… yapmış olurdu",
+    "promptTr": "Grevi bilseydim dün vapura binerdim.",
+    "explanation": "Geçmişte gerçekleşmeyen koşulun sonucu would have ve üçüncü biçimle kurulur."
+  },
+  {
+    "id": 148,
+    "category": "Dil bilgisi",
+    "question": "The young violinist hopes _____ the orchestra next year.",
+    "options": [
+      "to join",
+      "join",
+      "joined",
+      "joining"
+    ],
+    "answer": "A",
+    "translation": "katılmak",
+    "promptTr": "Genç kemancı gelecek yıl orkestraya katılmayı umuyor.",
+    "explanation": "Önceki fiil bu anlamda to ile mastar alır."
+  },
+  {
+    "id": 149,
+    "category": "Dil bilgisi",
+    "question": "Rental prices here exceed _____ in the suburbs.",
+    "options": [
+      "that",
+      "this",
+      "it",
+      "those"
+    ],
+    "answer": "D",
+    "translation": "… olanlar",
+    "promptTr": "Buradaki kiralar banliyölerdekini aşıyor.",
+    "explanation": "Karşılaştırmada tekrar edilmeyen çoğul ismi those karşılar."
+  },
+  {
+    "id": 150,
+    "category": "Dil bilgisi",
+    "question": "My grandfather, _____ turns eighty today, still sails.",
+    "options": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+    ],
+    "answer": "A",
+    "translation": "… yapan kişi",
+    "promptTr": "Bugün seksen yaşına giren dedem hâlâ yelken yapıyor.",
+    "explanation": "Ardından gelen fiilin öznesi bir kişidir. Bu görevi who üstlenir."
+  },
+  {
+    "id": 151,
+    "category": "Dil bilgisi",
+    "question": "It took months to adapt _____ living abroad.",
+    "options": [
+      "at",
+      "to",
+      "for",
+      "with"
+    ],
+    "answer": "B",
+    "translation": "-e, -a",
+    "promptTr": "Yurt dışında yaşamaya uyum sağlamak aylar sürdü.",
+    "explanation": "Buradaki to bir edattır. Ardından isim veya -ing biçimi gelebilir."
+  },
+  {
+    "id": 152,
+    "category": "Dil bilgisi",
+    "question": "Is that the village _____ your father grew up?",
+    "options": [
+      "whose",
+      "whom",
+      "which",
+      "where"
+    ],
+    "answer": "D",
+    "translation": "… yer",
+    "promptTr": "Babanın büyüdüğü köy orası mı?",
+    "explanation": "Yan cümlede özne ve yüklem tamamdır. Yer bilgisini where sağlar."
+  },
+  {
+    "id": 153,
+    "category": "Dil bilgisi",
+    "question": "We kept the windows open _____ it was freezing outside.",
+    "options": [
+      "during",
+      "although",
+      "because of",
+      "despite"
+    ],
+    "answer": "B",
+    "translation": "… rağmen",
+    "promptTr": "Dışarısı dondurucu olmasına rağmen pencereleri açık tuttuk.",
+    "explanation": "Ardından özne ve çekimli fiil gelen zıtlık cümlesini although bağlar."
+  },
+  {
+    "id": 154,
+    "category": "Dil bilgisi",
+    "question": "The teacher from _____ I learned Latin now lives in Rome.",
+    "options": [
+      "whom",
+      "that",
+      "whose",
+      "who"
+    ],
+    "answer": "A",
+    "translation": "ilgili kişi",
+    "promptTr": "Latince öğrendiğim öğretmen şimdi Roma’da yaşıyor.",
+    "explanation": "Bir edattan hemen sonra kişiye gönderme yapan resmî nesne zamiri whom olur."
+  },
+  {
+    "id": 155,
+    "category": "Dil bilgisi",
+    "question": "They whispered _____ nobody would wake up.",
+    "options": [
+      "because of",
+      "despite",
+      "in order to",
+      "so that"
+    ],
+    "answer": "D",
+    "translation": "… için",
+    "promptTr": "Kimse uyanmasın diye fısıldadılar.",
+    "explanation": "Amaç bildiren bölümün kendi öznesi ve kip fiili vardır. So that bu yapıyı bağlar."
+  },
+  {
+    "id": 156,
+    "category": "Dil bilgisi",
+    "question": "As a general rule, _____ furniture is sold separately here.  (Ø = no article)",
+    "options": [
+      "Ø",
+      "a",
+      "an",
+      "every"
+    ],
+    "answer": "A",
+    "translation": "artikelsiz kullanım",
+    "promptTr": "Burada genel kural olarak mobilyalar ayrı satılır.",
+    "explanation": "Genel kavramlar ve kalıplaşmış günlük faaliyetler burada artikelsiz kullanılır."
+  },
+  {
+    "id": 157,
+    "category": "Dil bilgisi",
+    "question": "The interviews are _____ recorded as we speak.",
+    "options": [
+      "being",
+      "have",
+      "be",
+      "been"
+    ],
+    "answer": "A",
+    "translation": "yapılmakta olan",
+    "promptTr": "Şu anda biz konuşurken görüşmeler kaydediliyor.",
+    "explanation": "Şu anda süren edilgen işlem is veya are ardından being ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 158,
+    "category": "Dil bilgisi",
+    "question": "My aunt is keen _____ growing her own vegetables.",
+    "options": [
+      "from",
+      "on",
+      "of",
+      "at"
+    ],
+    "answer": "B",
+    "translation": "üzerinde veya -e bağlı",
+    "promptTr": "Teyzem kendi sebzelerini yetiştirmeye meraklıdır.",
+    "explanation": "Bu kullanımda fiil ya da sıfat on edatıyla tamamlanır."
+  },
+  {
+    "id": 159,
+    "category": "Dil bilgisi",
+    "question": "This path is just as steep _____ the northern trail.",
+    "options": [
+      "that",
+      "than",
+      "like",
+      "as"
+    ],
+    "answer": "D",
+    "translation": "kadar",
+    "promptTr": "Bu yol kuzey patikası kadar dik.",
+    "explanation": "Eşitlik karşılaştırmasında as ve sıfat ya da zarf sonrasında ikinci as gelir."
+  },
+  {
+    "id": 160,
+    "category": "Dil bilgisi",
+    "question": "The fence keeps the sheep _____ wandering onto the road.",
+    "options": [
+      "at",
+      "of",
+      "for",
+      "from"
+    ],
+    "answer": "D",
+    "translation": "-den, -dan",
+    "promptTr": "Çit koyunların yola çıkmasını engelliyor.",
+    "explanation": "Ayrılma, korunma ya da kaynak ilişkisi from ile kurulur."
+  },
+  {
+    "id": 161,
+    "category": "Dil bilgisi",
+    "question": "The stage is _____ decorated by students right now.",
+    "options": [
+      "been",
+      "have",
+      "being",
+      "be"
+    ],
+    "answer": "C",
+    "translation": "yapılmakta olan",
+    "promptTr": "Sahne şu anda öğrenciler tarafından süsleniyor.",
+    "explanation": "Şu anda süren edilgen işlem is veya are ardından being ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 162,
+    "category": "Dil bilgisi",
+    "question": "My neighbor offered _____ the search party.",
+    "options": [
+      "joined",
+      "join",
+      "joining",
+      "to join"
+    ],
+    "answer": "D",
+    "translation": "katılmak",
+    "promptTr": "Komşum arama ekibine katılmayı teklif etti.",
+    "explanation": "Önceki fiil bu anlamda to ile mastar alır."
+  },
+  {
+    "id": 163,
+    "category": "Dil bilgisi",
+    "question": "Who paid _____ the musicians’ accommodation?",
+    "options": [
+      "at",
+      "on",
+      "of",
+      "for"
+    ],
+    "answer": "D",
+    "translation": "için",
+    "promptTr": "Müzisyenlerin konaklama ücretini kim ödedi?",
+    "explanation": "Önceki ifade for ile amaç, gerekçe veya karşılık bildirir."
+  },
+  {
+    "id": 164,
+    "category": "Dil bilgisi",
+    "question": "The musicians _____ performed in five cities so far this month.",
+    "options": [
+      "is",
+      "have",
+      "has",
+      "was"
+    ],
+    "answer": "B",
+    "translation": "… yaptılar",
+    "promptTr": "Müzisyenler bu ay şimdiye kadar beş şehirde sahneye çıktılar.",
+    "explanation": "Çoğul özneyle bugüne kadarki deneyim veya değişim have ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 165,
+    "category": "Dil bilgisi",
+    "question": "The dancers watched _____ in the mirror.",
+    "options": [
+      "themselves",
+      "they",
+      "their",
+      "them"
+    ],
+    "answer": "A",
+    "translation": "kendileri",
+    "promptTr": "Dansçılar aynada kendilerini izlediler.",
+    "explanation": "Özne ve eylemden etkilenen kişiler aynı olduğunda çoğul dönüşlü zamir gerekir."
+  },
+  {
+    "id": 166,
+    "category": "Dil bilgisi",
+    "question": "He left without _____ his umbrella.",
+    "options": [
+      "taken",
+      "take",
+      "taking",
+      "to take"
+    ],
+    "answer": "C",
+    "translation": "almak veya yapmak",
+    "promptTr": "Şemsiyesini almadan çıktı.",
+    "explanation": "Bu fiil veya edat sonrasında eylem -ing biçiminde kullanılır."
+  },
+  {
+    "id": 167,
+    "category": "Dil bilgisi",
+    "question": "Most of these children go to bed after playing _____ chess.  (Ø = no article)",
+    "options": [
+      "a",
+      "an",
+      "Ø",
+      "every"
+    ],
+    "answer": "C",
+    "translation": "artikelsiz kullanım",
+    "promptTr": "Bu çocukların çoğu satranç oynadıktan sonra yatar.",
+    "explanation": "Genel kavramlar ve kalıplaşmış günlük faaliyetler burada artikelsiz kullanılır."
+  },
+  {
+    "id": 168,
+    "category": "Dil bilgisi",
+    "question": "My neighbors usually eat _____ dinner at eight.  (Ø = no article)",
+    "options": [
+      "Ø",
+      "a",
+      "an",
+      "every"
+    ],
+    "answer": "A",
+    "translation": "artikelsiz kullanım",
+    "promptTr": "Komşularım genellikle akşam yemeğini sekizde yer.",
+    "explanation": "Genel kavramlar ve kalıplaşmış günlük faaliyetler burada artikelsiz kullanılır."
+  },
+  {
+    "id": 169,
+    "category": "Dil bilgisi",
+    "question": "The smell made everyone _____ the kitchen.",
+    "options": [
+      "to leave",
+      "leaving",
+      "leave",
+      "left"
+    ],
+    "answer": "C",
+    "translation": "ayrılmak veya bırakmak",
+    "promptTr": "Koku herkesin mutfaktan çıkmasına neden oldu.",
+    "explanation": "Buradaki yapı ikinci fiilin yalın biçimini gerektirir."
+  },
+  {
+    "id": 170,
+    "category": "Dil bilgisi",
+    "question": "The trophy has never _____ displayed outside the club.",
+    "options": [
+      "was",
+      "being",
+      "be",
+      "been"
+    ],
+    "answer": "D",
+    "translation": "edilgen yapı",
+    "promptTr": "Kupa daha önce kulüp dışında hiç sergilenmedi.",
+    "explanation": "Have veya has sonrasında edilgen yapı için been ve üçüncü biçim kullanılır."
+  },
+  {
+    "id": 171,
+    "category": "Dil bilgisi",
+    "question": "The orchestra _____ rehearsing when I passed the hall yesterday. Treat the orchestra as one unit.",
+    "options": [
+      "were",
+      "has",
+      "is",
+      "was"
+    ],
+    "answer": "D",
+    "translation": "… yapıyordu",
+    "promptTr": "Dün salonun önünden geçtiğimde orkestra prova yapıyordu.",
+    "explanation": "Geçmişte belirli bir anda süren eylem tekil özneyle was ve -ing alır."
+  },
+  {
+    "id": 172,
+    "category": "Dil bilgisi",
+    "question": "The judge gave priority _____ urgent cases.",
+    "options": [
+      "to",
+      "for",
+      "with",
+      "at"
+    ],
+    "answer": "A",
+    "translation": "-e, -a",
+    "promptTr": "Hâkim acil davalara öncelik verdi.",
+    "explanation": "Buradaki to bir edattır. Ardından isim veya -ing biçimi gelebilir."
+  },
+  {
+    "id": 173,
+    "category": "Dil bilgisi",
+    "question": "There was very _____ evidence to support his story.",
+    "options": [
+      "little",
+      "several",
+      "few",
+      "many"
+    ],
+    "answer": "A",
+    "translation": "çok az",
+    "promptTr": "Anlattıklarını destekleyen çok az kanıt vardı.",
+    "explanation": "Very little sayılamayan bir miktarın azlığını bildirir."
+  },
+  {
+    "id": 174,
+    "category": "Dil bilgisi",
+    "question": "Our results agree _____ the predictions made in June.",
+    "options": [
+      "at",
+      "to",
+      "of",
+      "with"
+    ],
+    "answer": "D",
+    "translation": "ile",
+    "promptTr": "Sonuçlarımız haziranda yapılan tahminlerle örtüşüyor.",
+    "explanation": "Önceki sözcük with edatıyla ilişki kurar."
+  },
+  {
+    "id": 175,
+    "category": "Dil bilgisi",
+    "question": "When I opened the safe last night, the jewels _____ already vanished.",
+    "options": [
+      "had",
+      "have",
+      "will",
+      "has"
+    ],
+    "answer": "A",
+    "translation": "… yapmıştı",
+    "promptTr": "Dün gece kasayı açtığımda mücevherler çoktan kaybolmuştu.",
+    "explanation": "Geçmişteki bir andan daha önce biten eylem için past perfect gerekir."
+  },
+  {
+    "id": 176,
+    "category": "Dil bilgisi",
+    "question": "My parents _____ never flown together before.",
+    "options": [
+      "have",
+      "was",
+      "has",
+      "is"
+    ],
+    "answer": "A",
+    "translation": "… yaptılar",
+    "promptTr": "Annemle babam daha önce hiç birlikte uçmadılar.",
+    "explanation": "Çoğul özneyle bugüne kadarki deneyim veya değişim have ve üçüncü biçimle anlatılır."
+  },
+  {
+    "id": 177,
+    "category": "Dil bilgisi",
+    "question": "The entrance _____ the cave is hidden by bushes.",
+    "options": [
+      "with",
+      "to",
+      "for",
+      "at"
+    ],
+    "answer": "B",
+    "translation": "-e, -a",
+    "promptTr": "Mağaranın girişi çalılarla kaplıdır.",
+    "explanation": "Buradaki to bir edattır. Ardından isim veya -ing biçimi gelebilir."
+  },
+  {
+    "id": 178,
+    "category": "Dil bilgisi",
+    "question": "Nobody knows _____ or not the manuscript is authentic.",
+    "options": [
+      "whether",
+      "what",
+      "how",
+      "that"
+    ],
+    "answer": "A",
+    "translation": "… olup olmadığı",
+    "promptTr": "El yazmasının gerçek olup olmadığını kimse bilmiyor.",
+    "explanation": "Or not ile iki olasılık arasında karar veya belirsizlik anlatılır."
+  },
+  {
+    "id": 179,
+    "category": "Dil bilgisi",
+    "question": "May we have _____ chance to perform?",
+    "options": [
+      "others",
+      "another",
+      "other",
+      "the others"
+    ],
+    "answer": "B",
+    "translation": "bir tane daha",
+    "promptTr": "Sahneye çıkmak için bir şans daha alabilir miyiz?",
+    "explanation": "Ek bir tekil sayılabilir isim için another kullanılır."
+  },
+  {
+    "id": 180,
+    "category": "Dil bilgisi",
+    "question": "Had you followed my directions, you _____ found the cottage immediately.",
+    "options": [
+      "will have",
+      "had",
+      "would",
+      "would have"
+    ],
+    "answer": "D",
+    "translation": "… yapmış olurdu",
+    "promptTr": "Yol tarifime uysaydın kır evini hemen bulurdun.",
+    "explanation": "Geçmişte gerçekleşmeyen koşulun sonucu would have ve üçüncü biçimle kurulur."
+  },
+  {
+    "id": 181,
+    "category": "Dil bilgisi",
+    "question": "The recipe requires very _____ preparation.",
+    "options": [
+      "few",
+      "many",
+      "several",
+      "little"
+    ],
+    "answer": "D",
+    "translation": "çok az",
+    "promptTr": "Tarif çok az hazırlık gerektiriyor.",
+    "explanation": "Very little sayılamayan bir miktarın azlığını bildirir."
+  },
+  {
+    "id": 182,
+    "category": "Dil bilgisi",
+    "question": "The children took part _____ a poetry contest.",
+    "options": [
+      "to",
+      "in",
+      "at",
+      "of"
+    ],
+    "answer": "B",
+    "translation": "içinde veya konusunda",
+    "promptTr": "Çocuklar şiir yarışmasına katıldı.",
+    "explanation": "Buradaki kalıp isim ya da fiil grubunu in edatıyla bağlar."
+  },
+  {
+    "id": 183,
+    "category": "Dil bilgisi",
+    "question": "The fountain, _____ once supplied drinking water, is now dry.",
+    "options": [
+      "that",
+      "which",
+      "whom",
+      "what"
+    ],
+    "answer": "B",
+    "translation": "… olan veya bu durum",
+    "promptTr": "Bir zamanlar içme suyu sağlayan çeşme artık kuru.",
+    "explanation": "Virgülle ayrılan açıklamada cansız bir varlığa ya da önceki olayın tamamına which ile dönülür."
+  },
+  {
+    "id": 184,
+    "category": "Dil bilgisi",
+    "question": "We spoke to ten sailors, three of _____ had seen the storm.",
+    "options": [
+      "that",
+      "who",
+      "whom",
+      "whose"
+    ],
+    "answer": "C",
+    "translation": "ilgili kişi",
+    "promptTr": "On denizciyle konuştuk. Üçü fırtınayı görmüştü.",
+    "explanation": "Bir edattan hemen sonra kişiye gönderme yapan resmî nesne zamiri whom olur."
+  },
+  {
+    "id": 185,
+    "category": "Dil bilgisi",
+    "question": "I lowered the screen _____ everyone could see.",
+    "options": [
+      "in order to",
+      "because of",
+      "despite",
+      "so that"
+    ],
+    "answer": "D",
+    "translation": "… için",
+    "promptTr": "Herkes görebilsin diye perdeyi indirdim.",
+    "explanation": "Amaç bildiren bölümün kendi öznesi ve kip fiili vardır. So that bu yapıyı bağlar."
+  },
+  {
+    "id": 186,
+    "category": "Dil bilgisi",
+    "question": "The horses _____ running freely when I first saw them in 2019.",
+    "options": [
+      "has",
+      "are",
+      "were",
+      "was"
+    ],
+    "answer": "C",
+    "translation": "… yapıyorlardı",
+    "promptTr": "Atları 2019’da ilk gördüğümde serbestçe koşuyorlardı.",
+    "explanation": "Geçmişte devam eden eylem çoğul özne ile were ve -ing alır."
+  },
+  {
+    "id": 187,
+    "category": "Dil bilgisi",
+    "question": "There is little chance _____ recovering the original painting.",
+    "options": [
+      "to",
+      "with",
+      "of",
+      "at"
+    ],
+    "answer": "C",
+    "translation": "-den veya -in",
+    "promptTr": "Özgün tabloyu geri alma olasılığı düşük.",
+    "explanation": "Önceki sıfat ya da isim of ile bir bütün oluşturur."
+  },
+  {
+    "id": 188,
+    "category": "Dil bilgisi",
+    "question": "The thunder forced the players _____ indoors.",
+    "options": [
+      "waited",
+      "wait",
+      "waiting",
+      "to wait"
+    ],
+    "answer": "D",
+    "translation": "beklemek",
+    "promptTr": "Gök gürültüsü oyuncuları içeride beklemeye zorladı.",
+    "explanation": "Bir kişiden bir şey yapması istendiğinde bu fiiller nesne ve to ile mastar alır."
+  },
+  {
+    "id": 189,
+    "category": "Dil bilgisi",
+    "question": "The field _____ we used to play is now a car park.",
+    "options": [
+      "which",
+      "where",
+      "whom",
+      "whose"
+    ],
+    "answer": "B",
+    "translation": "… yer",
+    "promptTr": "Eskiden oynadığımız alan şimdi otopark.",
+    "explanation": "Yan cümlede özne ve yüklem tamamdır. Yer bilgisini where sağlar."
+  },
+  {
+    "id": 190,
+    "category": "Dil bilgisi",
+    "question": "Very _____ progress was made during the winter.",
+    "options": [
+      "several",
+      "little",
+      "few",
+      "many"
+    ],
+    "answer": "B",
+    "translation": "çok az",
+    "promptTr": "Kış boyunca çok az ilerleme kaydedildi.",
+    "explanation": "Very little sayılamayan bir miktarın azlığını bildirir."
+  },
+  {
+    "id": 191,
+    "category": "Dil bilgisi",
+    "question": "The path narrowed _____ quickly that we had to walk in single file.",
+    "options": [
+      "enough",
+      "too",
+      "so",
+      "such"
+    ],
+    "answer": "C",
+    "translation": "o kadar",
+    "promptTr": "Yol o kadar hızlı daraldı ki tek sıra yürümek zorunda kaldık.",
+    "explanation": "Sıfat veya zarfın ardından sonuç bildiren that geldiğinde so kullanılır."
+  },
+  {
+    "id": 192,
+    "category": "Dil bilgisi",
+    "question": "Can you persuade your sister _____ a little longer?",
+    "options": [
+      "to wait",
+      "waited",
+      "wait",
+      "waiting"
+    ],
+    "answer": "A",
+    "translation": "beklemek",
+    "promptTr": "Kız kardeşini biraz daha beklemeye ikna edebilir misin?",
+    "explanation": "Bir kişiden bir şey yapması istendiğinde bu fiiller nesne ve to ile mastar alır."
+  },
+  {
+    "id": 193,
+    "category": "Dil bilgisi",
+    "question": "How _____ sheets of paper fit in this tray?",
+    "options": [
+      "every",
+      "much",
+      "little",
+      "many"
+    ],
+    "answer": "D",
+    "translation": "kaç tane",
+    "promptTr": "Bu tepsiye kaç yaprak kâğıt sığar?",
+    "explanation": "How many çoğul sayılabilir birimlerin sayısını sorar."
+  },
+  {
+    "id": 194,
+    "category": "Dil bilgisi",
+    "question": "The twins _____ arguing when the referee arrived yesterday.",
+    "options": [
+      "are",
+      "was",
+      "has",
+      "were"
+    ],
+    "answer": "D",
+    "translation": "… yapıyorlardı",
+    "promptTr": "Dün hakem geldiğinde ikizler tartışıyordu.",
+    "explanation": "Geçmişte devam eden eylem çoğul özne ile were ve -ing alır."
+  },
+  {
+    "id": 195,
+    "category": "Dil bilgisi",
+    "question": "Give me _____ minute to finish this sketch.",
+    "options": [
+      "another",
+      "others",
+      "the others",
+      "other"
+    ],
+    "answer": "A",
+    "translation": "bir tane daha",
+    "promptTr": "Bu eskizi bitirmem için bir dakika daha ver.",
+    "explanation": "Ek bir tekil sayılabilir isim için another kullanılır."
+  },
+  {
+    "id": 196,
+    "category": "Dil bilgisi",
+    "question": "On this map, _____ of the eight districts is a different color.",
+    "options": [
+      "each",
+      "every",
+      "both",
+      "all"
+    ],
+    "answer": "A",
+    "translation": "her biri",
+    "promptTr": "Bu haritada sekiz bölgenin her biri farklı renktedir.",
+    "explanation": "Of sonrasında çoğul grup olsa da tekil yüklem her bir üyenin ayrı ele alındığını gösterir."
+  },
+  {
+    "id": 197,
+    "category": "Dil bilgisi",
+    "question": "If I were taller, I _____ reach the top shelf easily.",
+    "options": [
+      "had",
+      "have",
+      "will",
+      "would"
+    ],
+    "answer": "D",
+    "translation": "… yapardım",
+    "promptTr": "Daha uzun olsaydım en üst rafa kolayca ulaşırdım.",
+    "explanation": "Gerçek dışı şimdiki koşulun sonucunda would ve yalın fiil gerekir."
+  },
+  {
+    "id": 198,
+    "category": "Dil bilgisi",
+    "question": "The second chapter is far more engaging _____ the first.",
+    "options": [
+      "as",
+      "that",
+      "than",
+      "when"
+    ],
+    "answer": "C",
+    "translation": "…-den, …-dan",
+    "promptTr": "İkinci bölüm ilkinden çok daha sürükleyici.",
+    "explanation": "Karşılaştırma derecesiyle iki öğeyi than bağlar."
+  },
+  {
+    "id": 199,
+    "category": "Dil bilgisi",
+    "question": "She has always been interested _____ ancient languages.",
+    "options": [
+      "in",
+      "of",
+      "at",
+      "to"
+    ],
+    "answer": "A",
+    "translation": "içinde veya konusunda",
+    "promptTr": "Eski dillere hep ilgi duymuştur.",
+    "explanation": "Buradaki kalıp isim ya da fiil grubunu in edatıyla bağlar."
+  },
+  {
+    "id": 200,
+    "category": "Dil bilgisi",
+    "question": "The shed offers very _____ protection against strong winds.",
+    "options": [
+      "many",
+      "several",
+      "little",
+      "few"
+    ],
+    "answer": "C",
+    "translation": "çok az",
+    "promptTr": "Kulübe güçlü rüzgârlara karşı çok az koruma sağlıyor.",
+    "explanation": "Very little sayılamayan bir miktarın azlığını bildirir."
+  },
+  {
+    "id": 201,
+    "category": "Kelime ve anlatım",
+    "question": "We need written _____ before entering the private garden.",
+    "options": [
+      "permissibly",
+      "permissible",
+      "permission",
+      "permit us"
+    ],
+    "answer": "C",
+    "translation": "izin",
+    "promptTr": "Özel bahçeye girmeden önce yazılı izin gerekiyor.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “permission” bu görevi üstlenir."
+  },
+  {
+    "id": 202,
+    "category": "Kelime ve anlatım",
+    "question": "The dancers moved _____ across the stage.",
+    "options": [
+      "graceful",
+      "grace",
+      "graces",
+      "gracefully"
+    ],
+    "answer": "D",
+    "translation": "zarafetle",
+    "promptTr": "Dansçılar sahnede zarafetle hareket etti.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “gracefully” bu görevi üstlenir."
+  },
+  {
+    "id": 203,
+    "category": "Kelime ve anlatım",
+    "question": "The aim is to _____ the range of evening classes.",
+    "options": [
+      "breadth",
+      "broad",
+      "broadly",
+      "broaden"
+    ],
+    "answer": "D",
+    "translation": "genişletmek",
+    "promptTr": "Amaç akşam derslerinin çeşitliliğini artırmak.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “broaden” bu görevi üstlenir."
+  },
+  {
+    "id": 204,
+    "category": "Kelime ve anlatım",
+    "question": "The volunteers handled the fragile glass _____.",
+    "options": [
+      "carefully",
+      "caring",
+      "care",
+      "careful"
+    ],
+    "answer": "A",
+    "translation": "dikkatle",
+    "promptTr": "Gönüllüler hassas camı dikkatle taşıdı.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “carefully” bu görevi üstlenir."
+  },
+  {
+    "id": 205,
+    "category": "Kelime ve anlatım",
+    "question": "The charity aims to _____ local artists with international buyers.",
+    "options": [
+      "connective",
+      "connection",
+      "connect",
+      "connected"
+    ],
+    "answer": "C",
+    "translation": "bağlamak",
+    "promptTr": "Kurum yerel sanatçıları uluslararası alıcılarla buluşturmayı amaçlıyor.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “connect” bu görevi üstlenir."
+  },
+  {
+    "id": 206,
+    "category": "Kelime ve anlatım",
+    "question": "The new bicycle folds _____ into a small bag.",
+    "options": [
+      "easy",
+      "easier than",
+      "ease",
+      "easily"
+    ],
+    "answer": "D",
+    "translation": "kolayca",
+    "promptTr": "Yeni bisiklet kolayca katlanıp küçük bir çantaya sığıyor.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “easily” bu görevi üstlenir."
+  },
+  {
+    "id": 207,
+    "category": "Kelime ve anlatım",
+    "question": "The path is too _____ for two cars to pass.",
+    "options": [
+      "narrowly",
+      "narrowing it",
+      "narrow",
+      "narrowness"
+    ],
+    "answer": "C",
+    "translation": "dar",
+    "promptTr": "Yol iki arabanın geçemeyeceği kadar dar.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “narrow” bu görevi üstlenir."
+  },
+  {
+    "id": 208,
+    "category": "Kelime ve anlatım",
+    "question": "The witness gave two mutually _____ accounts.",
+    "options": [
+      "contradiction",
+      "contradict",
+      "contradictory",
+      "contradicting them"
+    ],
+    "answer": "C",
+    "translation": "çelişkili",
+    "promptTr": "Tanık birbiriyle çelişen iki ifade verdi.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “contradictory” bu görevi üstlenir."
+  },
+  {
+    "id": 209,
+    "category": "Kelime ve anlatım",
+    "question": "Her _____ to detail made the miniature portraits convincing.",
+    "options": [
+      "attend",
+      "attention",
+      "attentive",
+      "attentively"
+    ],
+    "answer": "B",
+    "translation": "dikkat",
+    "promptTr": "Ayrıntılara gösterdiği dikkat minyatür portreleri inandırıcı kıldı.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “attention” bu görevi üstlenir."
+  },
+  {
+    "id": 210,
+    "category": "Kelime ve anlatım",
+    "question": "The task requires a highly _____ approach.",
+    "options": [
+      "creation",
+      "create",
+      "creative",
+      "creatively"
+    ],
+    "answer": "C",
+    "translation": "yaratıcı",
+    "promptTr": "Görev oldukça yaratıcı bir yaklaşım gerektiriyor.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “creative” bu görevi üstlenir."
+  },
+  {
+    "id": 211,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the train was announced over the loudspeaker.",
+    "options": [
+      "arrives",
+      "arrival",
+      "arrive",
+      "arrived"
+    ],
+    "answer": "B",
+    "translation": "varış",
+    "promptTr": "Trenin varışı hoparlörden duyuruldu.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “arrival” bu görevi üstlenir."
+  },
+  {
+    "id": 212,
+    "category": "Kelime ve anlatım",
+    "question": "The moon was only _____ visible through the clouds.",
+    "options": [
+      "partial",
+      "partially",
+      "part",
+      "partition"
+    ],
+    "answer": "B",
+    "translation": "kısmen",
+    "promptTr": "Ay bulutların arasından yalnızca kısmen görülüyordu.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “partially” bu görevi üstlenir."
+  },
+  {
+    "id": 213,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the new species surprised the scientists.",
+    "options": [
+      "discovered",
+      "discover",
+      "discovery",
+      "discovering it"
+    ],
+    "answer": "C",
+    "translation": "keşif",
+    "promptTr": "Yeni türün keşfi bilim insanlarını şaşırttı.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “discovery” bu görevi üstlenir."
+  },
+  {
+    "id": 214,
+    "category": "Kelime ve anlatım",
+    "question": "Is the wooden platform strong enough to _____ our combined weight?",
+    "options": [
+      "supportive",
+      "support",
+      "supporting",
+      "supported"
+    ],
+    "answer": "B",
+    "translation": "taşımak",
+    "promptTr": "Ahşap platform toplam ağırlığımızı taşıyacak kadar güçlü mü?",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “support” bu görevi üstlenir."
+  },
+  {
+    "id": 215,
+    "category": "Kelime ve anlatım",
+    "question": "The audience listened _____ as the survivor spoke.",
+    "options": [
+      "attentively",
+      "attention",
+      "attentive",
+      "attend"
+    ],
+    "answer": "A",
+    "translation": "dikkatle",
+    "promptTr": "Hayatta kalan kişi konuşurken dinleyiciler dikkatle dinledi.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “attentively” bu görevi üstlenir."
+  },
+  {
+    "id": 216,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the city has grown by ten percent.",
+    "options": [
+      "population",
+      "populous",
+      "populated",
+      "populate"
+    ],
+    "answer": "A",
+    "translation": "nüfus",
+    "promptTr": "Şehrin nüfusu yüzde on arttı.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “population” bu görevi üstlenir."
+  },
+  {
+    "id": 217,
+    "category": "Kelime ve anlatım",
+    "question": "The two teams worked _____ of one another.",
+    "options": [
+      "independence",
+      "independent",
+      "independency",
+      "independently"
+    ],
+    "answer": "D",
+    "translation": "bağımsız olarak",
+    "promptTr": "İki ekip birbirinden bağımsız çalıştı.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “independently” bu görevi üstlenir."
+  },
+  {
+    "id": 218,
+    "category": "Kelime ve anlatım",
+    "question": "The judge requested a _____ description of the incident.",
+    "options": [
+      "precise",
+      "preciseness",
+      "precisely",
+      "precision"
+    ],
+    "answer": "A",
+    "translation": "kesin",
+    "promptTr": "Hâkim olayın kesin bir tarifini istedi.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “precise” bu görevi üstlenir."
+  },
+  {
+    "id": 219,
+    "category": "Kelime ve anlatım",
+    "question": "The village became almost _____ after the landslide blocked the only road.",
+    "options": [
+      "accessibility",
+      "access",
+      "inaccessible",
+      "accessed"
+    ],
+    "answer": "C",
+    "translation": "erişilemez",
+    "promptTr": "Tek yol kapanınca köye ulaşmak neredeyse imkânsızlaştı.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “inaccessible” bu görevi üstlenir."
+  },
+  {
+    "id": 220,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of clean water is a major concern on the island.",
+    "options": [
+      "scarce",
+      "scarcer",
+      "scarcity",
+      "scarcely"
+    ],
+    "answer": "C",
+    "translation": "kıtlık",
+    "promptTr": "Temiz su kıtlığı adada önemli bir kaygı kaynağıdır.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “scarcity” bu görevi üstlenir."
+  },
+  {
+    "id": 221,
+    "category": "Kelime ve anlatım",
+    "question": "We cannot _____ the exact path of a hurricane.",
+    "options": [
+      "predict",
+      "predictably",
+      "prediction",
+      "predictable"
+    ],
+    "answer": "A",
+    "translation": "tahmin etmek",
+    "promptTr": "Kasırganın tam rotasını tahmin edemeyiz.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “predict” bu görevi üstlenir."
+  },
+  {
+    "id": 222,
+    "category": "Kelime ve anlatım",
+    "question": "Could you _____ the difference between the two plans?",
+    "options": [
+      "explain",
+      "explanatory",
+      "explained",
+      "explanation"
+    ],
+    "answer": "A",
+    "translation": "açıklamak",
+    "promptTr": "İki plan arasındaki farkı açıklayabilir misiniz?",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “explain” bu görevi üstlenir."
+  },
+  {
+    "id": 223,
+    "category": "Kelime ve anlatım",
+    "question": "The council gave its formal _____ to the proposal.",
+    "options": [
+      "approve",
+      "approval",
+      "approvingly",
+      "approved"
+    ],
+    "answer": "B",
+    "translation": "onay",
+    "promptTr": "Belediye meclisi öneriye resmî onay verdi.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “approval” bu görevi üstlenir."
+  },
+  {
+    "id": 224,
+    "category": "Kelime ve anlatım",
+    "question": "New signs should _____ visitors to the correct entrance.",
+    "options": [
+      "direction",
+      "direct",
+      "directed",
+      "directly"
+    ],
+    "answer": "B",
+    "translation": "yönlendirmek",
+    "promptTr": "Yeni tabelalar ziyaretçileri doğru girişe yönlendirmeli.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “direct” bu görevi üstlenir."
+  },
+  {
+    "id": 225,
+    "category": "Kelime ve anlatım",
+    "question": "A short break can _____ tension during a debate.",
+    "options": [
+      "reduction",
+      "reducing",
+      "reduce",
+      "reduced"
+    ],
+    "answer": "C",
+    "translation": "azaltmak",
+    "promptTr": "Kısa bir mola tartışma sırasında gerginliği azaltabilir.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “reduce” bu görevi üstlenir."
+  },
+  {
+    "id": 226,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the bridge is limited to six meters.",
+    "options": [
+      "wide",
+      "width",
+      "widen",
+      "widely"
+    ],
+    "answer": "B",
+    "translation": "genişlik",
+    "promptTr": "Köprünün genişliği altı metreyle sınırlı.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “width” bu görevi üstlenir."
+  },
+  {
+    "id": 227,
+    "category": "Kelime ve anlatım",
+    "question": "The unexpected _____ of the lead actor delayed filming.",
+    "options": [
+      "absence",
+      "absently",
+      "absenting",
+      "absent"
+    ],
+    "answer": "A",
+    "translation": "yokluk",
+    "promptTr": "Başrol oyuncusunun beklenmedik yokluğu çekimleri geciktirdi.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “absence” bu görevi üstlenir."
+  },
+  {
+    "id": 228,
+    "category": "Kelime ve anlatım",
+    "question": "The earliest train is our most _____ option.",
+    "options": [
+      "convenience",
+      "convenient",
+      "convene",
+      "conveniently"
+    ],
+    "answer": "B",
+    "translation": "uygun",
+    "promptTr": "En erken tren en uygun seçeneğimiz.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “convenient” bu görevi üstlenir."
+  },
+  {
+    "id": 229,
+    "category": "Kelime ve anlatım",
+    "question": "A tiny bell rang _____ whenever someone entered.",
+    "options": [
+      "softness",
+      "soft",
+      "softly",
+      "soften"
+    ],
+    "answer": "C",
+    "translation": "hafifçe",
+    "promptTr": "Biri girdiğinde küçük bir zil hafifçe çaldı.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “softly” bu görevi üstlenir."
+  },
+  {
+    "id": 230,
+    "category": "Kelime ve anlatım",
+    "question": "We must _____ the original color of the fabric.",
+    "options": [
+      "preserving",
+      "preserved",
+      "preserve",
+      "preservation"
+    ],
+    "answer": "C",
+    "translation": "korumak",
+    "promptTr": "Kumaşın özgün rengini korumalıyız.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “preserve” bu görevi üstlenir."
+  },
+  {
+    "id": 231,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the missing child brought relief to everyone.",
+    "options": [
+      "return safely",
+      "safely returned",
+      "returned safe",
+      "safe return"
+    ],
+    "answer": "D",
+    "translation": "sağ salim dönüş",
+    "promptTr": "Kayıp çocuğun sağ salim dönmesi herkesi rahatlattı.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “safe return” bu görevi üstlenir."
+  },
+  {
+    "id": 232,
+    "category": "Kelime ve anlatım",
+    "question": "Our guide explained the rules so _____ that no one had questions.",
+    "options": [
+      "clarify",
+      "clarity",
+      "clear",
+      "clearly"
+    ],
+    "answer": "D",
+    "translation": "açıkça",
+    "promptTr": "Rehber kuralları o kadar net açıkladı ki kimsenin sorusu kalmadı.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “clearly” bu görevi üstlenir."
+  },
+  {
+    "id": 233,
+    "category": "Kelime ve anlatım",
+    "question": "The room was _____ decorated with handmade lanterns.",
+    "options": [
+      "beauty",
+      "beautifully",
+      "beautify",
+      "beautiful"
+    ],
+    "answer": "B",
+    "translation": "güzelce",
+    "promptTr": "Oda el yapımı fenerlerle güzelce süslenmişti.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “beautifully” bu görevi üstlenir."
+  },
+  {
+    "id": 234,
+    "category": "Kelime ve anlatım",
+    "question": "You can _____ your vocabulary by reading widely.",
+    "options": [
+      "richly",
+      "rich",
+      "richness",
+      "enrich"
+    ],
+    "answer": "D",
+    "translation": "zenginleştirmek",
+    "promptTr": "Çeşitli metinler okuyarak kelime bilginizi zenginleştirebilirsiniz.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “enrich” bu görevi üstlenir."
+  },
+  {
+    "id": 235,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the fishing industry affected the entire coast.",
+    "options": [
+      "declines rapidly",
+      "decline",
+      "declining sharply",
+      "declined"
+    ],
+    "answer": "B",
+    "translation": "gerileme",
+    "promptTr": "Balıkçılık sektörünün gerilemesi tüm kıyıyı etkiledi.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “decline” bu görevi üstlenir."
+  },
+  {
+    "id": 236,
+    "category": "Kelime ve anlatım",
+    "question": "The costs were _____ divided among the five partners.",
+    "options": [
+      "equalize",
+      "equals",
+      "equality",
+      "equally"
+    ],
+    "answer": "D",
+    "translation": "eşit olarak",
+    "promptTr": "Masraflar beş ortak arasında eşit olarak paylaşıldı.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “equally” bu görevi üstlenir."
+  },
+  {
+    "id": 237,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the tunnel remains unknown.",
+    "options": [
+      "lengthy",
+      "long",
+      "lengthen",
+      "length"
+    ],
+    "answer": "D",
+    "translation": "uzunluk",
+    "promptTr": "Tünelin uzunluğu hâlâ bilinmiyor.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “length” bu görevi üstlenir."
+  },
+  {
+    "id": 238,
+    "category": "Kelime ve anlatım",
+    "question": "The _____ of the equipment is checked annually.",
+    "options": [
+      "rely",
+      "reliability",
+      "reliable",
+      "reliably"
+    ],
+    "answer": "B",
+    "translation": "güvenilirlik",
+    "promptTr": "Ekipmanın güvenilirliği her yıl kontrol edilir.",
+    "explanation": "İsim grubunun merkezinde bir isim gerekir. “reliability” bu görevi üstlenir."
+  },
+  {
+    "id": 239,
+    "category": "Kelime ve anlatım",
+    "question": "The winner gave a surprisingly _____ speech lasting just a minute.",
+    "options": [
+      "brevity",
+      "briefed",
+      "brief",
+      "briefly"
+    ],
+    "answer": "C",
+    "translation": "kısa",
+    "promptTr": "Kazanan yalnızca bir dakika süren şaşırtıcı derecede kısa bir konuşma yaptı.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “brief” bu görevi üstlenir."
+  },
+  {
+    "id": 240,
+    "category": "Kelime ve anlatım",
+    "question": "The jury reached a _____ verdict with no dissenting votes.",
+    "options": [
+      "unanimously",
+      "unanimity",
+      "unite",
+      "unanimous"
+    ],
+    "answer": "D",
+    "translation": "oy birliğiyle alınan",
+    "promptTr": "Jüri karşı oy olmadan oy birliğiyle karar verdi.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “unanimous” bu görevi üstlenir."
+  },
+  {
+    "id": 241,
+    "category": "Kelime ve anlatım",
+    "question": "The tickets sold out _____ after the announcement.",
+    "options": [
+      "immediately",
+      "immediateness",
+      "immediacy",
+      "immediate"
+    ],
+    "answer": "A",
+    "translation": "hemen",
+    "promptTr": "Biletler duyurudan hemen sonra tükendi.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “immediately” bu görevi üstlenir."
+  },
+  {
+    "id": 242,
+    "category": "Kelime ve anlatım",
+    "question": "Her argument was particularly _____ because it included original evidence.",
+    "options": [
+      "persuade",
+      "persuasion",
+      "persuasively",
+      "persuasive"
+    ],
+    "answer": "D",
+    "translation": "ikna edici",
+    "promptTr": "Özgün kanıtlar içerdiği için savı özellikle ikna ediciydi.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “persuasive” bu görevi üstlenir."
+  },
+  {
+    "id": 243,
+    "category": "Kelime ve anlatım",
+    "question": "The camera can _____ even tiny movements.",
+    "options": [
+      "detect",
+      "detection",
+      "detected",
+      "detectable"
+    ],
+    "answer": "A",
+    "translation": "algılamak",
+    "promptTr": "Kamera çok küçük hareketleri bile algılayabilir.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “detect” bu görevi üstlenir."
+  },
+  {
+    "id": 244,
+    "category": "Kelime ve anlatım",
+    "question": "The new cushions will _____ the sound of footsteps.",
+    "options": [
+      "soft",
+      "softly",
+      "softness",
+      "soften"
+    ],
+    "answer": "D",
+    "translation": "hafifletmek",
+    "promptTr": "Yeni minderler ayak sesini hafifletecek.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “soften” bu görevi üstlenir."
+  },
+  {
+    "id": 245,
+    "category": "Kelime ve anlatım",
+    "question": "The editor asked us to _____ the final paragraph.",
+    "options": [
+      "shortness",
+      "shorter",
+      "shortly",
+      "shorten"
+    ],
+    "answer": "D",
+    "translation": "kısaltmak",
+    "promptTr": "Editör son paragrafı kısaltmamızı istedi.",
+    "explanation": "Kip fiili veya mastar belirtecinden sonra fiilin yalın biçimi gelir. “shorten” bu görevi üstlenir."
+  },
+  {
+    "id": 246,
+    "category": "Kelime ve anlatım",
+    "question": "A thick layer of snow made the roads extremely _____.",
+    "options": [
+      "dangerously",
+      "dangerous",
+      "endanger",
+      "danger"
+    ],
+    "answer": "B",
+    "translation": "tehlikeli",
+    "promptTr": "Kalın kar tabakası yolları son derece tehlikeli hâle getirdi.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “dangerous” bu görevi üstlenir."
+  },
+  {
+    "id": 247,
+    "category": "Kelime ve anlatım",
+    "question": "The two paintings are almost _____ to the untrained eye.",
+    "options": [
+      "identify",
+      "identity",
+      "identically",
+      "identical"
+    ],
+    "answer": "D",
+    "translation": "aynı",
+    "promptTr": "Eğitimsiz bir göz için iki tablo neredeyse aynı.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “identical” bu görevi üstlenir."
+  },
+  {
+    "id": 248,
+    "category": "Kelime ve anlatım",
+    "question": "The pianist played the passage _____ despite the distraction.",
+    "options": [
+      "flawless",
+      "flaw",
+      "flawlessly",
+      "flaws"
+    ],
+    "answer": "C",
+    "translation": "kusursuzca",
+    "promptTr": "Piyanist dikkat dağıtıcı unsura rağmen bölümü kusursuz çaldı.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “flawlessly” bu görevi üstlenir."
+  },
+  {
+    "id": 249,
+    "category": "Kelime ve anlatım",
+    "question": "The two accounts differ _____ in their descriptions of the suspect.",
+    "options": [
+      "considerable",
+      "consider",
+      "considerably",
+      "consideration"
+    ],
+    "answer": "C",
+    "translation": "önemli ölçüde",
+    "promptTr": "İki anlatım şüphelinin tarifi açısından önemli ölçüde farklı.",
+    "explanation": "Eylemin nasıl veya ne ölçüde gerçekleştiğini zarf belirtir. “considerably” bu görevi üstlenir."
+  },
+  {
+    "id": 250,
+    "category": "Kelime ve anlatım",
+    "question": "A good map is _____ when exploring unfamiliar streets.",
+    "options": [
+      "invaluable",
+      "valuably",
+      "evaluate",
+      "value"
+    ],
+    "answer": "A",
+    "translation": "çok değerli",
+    "promptTr": "Yabancı sokakları keşfederken iyi bir harita çok değerlidir.",
+    "explanation": "Bir niteliği ifade etmek için sıfat gerekir. “invaluable” bu görevi üstlenir."
+  },
+  {
+    "id": 251,
+    "category": "Diyalog",
+    "question": "The radio is too loud. Ask for less volume while keeping it on. Choose the best response.",
+    "options": [
+      "Could you turn it down?",
+      "Could you turn it up?",
+      "Could you start it over?",
+      "Could you switch it off?"
+    ],
+    "answer": "A",
+    "translation": "Sesini kısar mısınız?",
+    "promptTr": "Radyo çok yüksek. Kapatmadan sesi azaltmalarını isteyin.",
+    "explanation": "Turn down ses düzeyini azaltır."
+  },
+  {
+    "id": 252,
+    "category": "Diyalog",
+    "question": "Someone says the plan needs work but gives no details. Ask for precision. Choose the best response.",
+    "options": [
+      "I’m all ears.",
+      "Let me finish my thought.",
+      "Could you be more specific?",
+      "Let’s agree to disagree."
+    ],
+    "answer": "C",
+    "translation": "Biraz daha açık olabilir misiniz?",
+    "promptTr": "Biri planın geliştirilmesi gerektiğini söylüyor ama ayrıntı vermiyor. Daha net olmasını isteyin.",
+    "explanation": "Specific somut ayrıntılar ister."
+  },
+  {
+    "id": 253,
+    "category": "Diyalog",
+    "question": "Your ticket involves two trains. Ask where to transfer. Choose the best response.",
+    "options": [
+      "Could I have an aisle seat?",
+      "Is this seat reserved?",
+      "Where do I change trains?",
+      "How long is the stopover?"
+    ],
+    "answer": "C",
+    "translation": "Nerede tren değiştireceğim?",
+    "promptTr": "Biletiniz iki tren içeriyor. Nerede aktarma yapacağınızı sorun.",
+    "explanation": "Change trains tren aktarmasıdır."
+  },
+  {
+    "id": 254,
+    "category": "Diyalog",
+    "question": "You need to check your timetable before confirming. Ask for a day to respond. Choose the best response.",
+    "options": [
+      "Can I get back to you tomorrow?",
+      "I’m afraid I can’t make it.",
+      "Could we bring it forward?",
+      "Count me in."
+    ],
+    "answer": "A",
+    "translation": "Yarın size dönebilir miyim?",
+    "promptTr": "Onaydan önce programınızı kontrol etmelisiniz. Yanıt için bir gün isteyin.",
+    "explanation": "Get back to someone sonradan cevap vermektir."
+  },
+  {
+    "id": 255,
+    "category": "Diyalog",
+    "question": "The shoes are slightly tight. Ask for one size larger. Choose the best response.",
+    "options": [
+      "Do you have the next size up?",
+      "Could I have a refund?",
+      "Could I try this on?",
+      "Does it come in navy?"
+    ],
+    "answer": "A",
+    "translation": "Bir büyük numarası var mı?",
+    "promptTr": "Ayakkabılar biraz sıkıyor. Bir numara büyüğünü isteyin.",
+    "explanation": "Next size up bir üst bedendir."
+  },
+  {
+    "id": 256,
+    "category": "Diyalog",
+    "question": "You know a shorter path through the park. Suggest using it. Choose the best response.",
+    "options": [
+      "Could you drop me off here?",
+      "I’ll give you a lift.",
+      "Let’s take a shortcut.",
+      "I’ll meet you halfway."
+    ],
+    "answer": "C",
+    "translation": "Kestirmeden gidelim.",
+    "promptTr": "Parktan geçen daha kısa bir yol biliyorsunuz. Onu kullanmayı önerin.",
+    "explanation": "Shortcut daha kısa yoldur."
+  },
+  {
+    "id": 257,
+    "category": "Diyalog",
+    "question": "You are leaving a project meeting early. Ask for future updates. Choose the best response.",
+    "options": [
+      "I’ll look into it.",
+      "Let’s call it a day.",
+      "Please keep me posted.",
+      "I’ll take it from here."
+    ],
+    "answer": "C",
+    "translation": "Beni gelişmelerden haberdar edin.",
+    "promptTr": "Proje toplantısından erken ayrılıyorsunuz. Gelişmelerin bildirilmesini isteyin.",
+    "explanation": "Keep someone posted düzenli bilgi vermektir."
+  },
+  {
+    "id": 258,
+    "category": "Diyalog",
+    "question": "You want the same shirt in dark blue. Ask about the color. Choose the best response.",
+    "options": [
+      "Could I try this on?",
+      "Could I have a refund?",
+      "Do you have the next size up?",
+      "Does it come in navy?"
+    ],
+    "answer": "D",
+    "translation": "Lacivert rengi var mı?",
+    "promptTr": "Aynı gömleğin koyu mavisini istiyorsunuz. Rengini sorun.",
+    "explanation": "Navy koyu mavi, yani laciverttir."
+  },
+  {
+    "id": 259,
+    "category": "Diyalog",
+    "question": "Everyone is tired after ten hours of work. Suggest stopping until tomorrow. Choose the best response.",
+    "options": [
+      "Please keep me posted.",
+      "I’ll look into it.",
+      "Let’s call it a day.",
+      "I’ll take it from here."
+    ],
+    "answer": "C",
+    "translation": "Bugünlük bu kadar yeter.",
+    "promptTr": "On saatlik çalışmadan sonra herkes yorgun. Yarına kadar işi bırakmayı önerin.",
+    "explanation": "Call it a day o günkü işi bitirmektir."
+  },
+  {
+    "id": 260,
+    "category": "Diyalog",
+    "question": "You have just heard about a decision for the very first time. Express surprise. Choose the best response.",
+    "options": [
+      "It slipped my mind.",
+      "It’s news to me.",
+      "It rings a bell.",
+      "It’s on the tip of my tongue."
+    ],
+    "answer": "B",
+    "translation": "Bunu ilk kez duyuyorum.",
+    "promptTr": "Bir kararı ilk kez duydunuz. Şaşkınlığınızı belirtin.",
+    "explanation": "News to me bilginin yeni olduğunu vurgular."
+  },
+  {
+    "id": 261,
+    "category": "Diyalog",
+    "question": "A meeting is at six. Ask whether it can happen earlier. Choose the best response.",
+    "options": [
+      "Can I get back to you tomorrow?",
+      "I’m afraid I can’t make it.",
+      "Could we bring it forward?",
+      "Count me in."
+    ],
+    "answer": "C",
+    "translation": "Daha erkene alabilir miyiz?",
+    "promptTr": "Toplantı altıda. Daha erken yapılabilir mi diye sorun.",
+    "explanation": "Bring forward zamanı öne çeker."
+  },
+  {
+    "id": 262,
+    "category": "Diyalog",
+    "question": "You were behind on emails but have finally answered all of them. Choose the best response.",
+    "options": [
+      "I’m taking the day off.",
+      "I’m caught up now.",
+      "I’m running late.",
+      "I’m ahead of schedule."
+    ],
+    "answer": "B",
+    "translation": "Artık birikmiş işim kalmadı.",
+    "promptTr": "E-postalarda gerideydiniz ama sonunda hepsini yanıtladınız.",
+    "explanation": "Caught up birikmiş işlere yetişildiğini belirtir."
+  },
+  {
+    "id": 263,
+    "category": "Diyalog",
+    "question": "You bought a watch for a wedding and would like decorative packaging. Choose the best response.",
+    "options": [
+      "May I see the receipt?",
+      "I’m just browsing.",
+      "Can I pay in installments?",
+      "Could you gift-wrap it?"
+    ],
+    "answer": "D",
+    "translation": "Hediye paketi yapar mısınız?",
+    "promptTr": "Düğün hediyesi olarak saat aldınız ve süslü paket istiyorsunuz.",
+    "explanation": "Gift-wrap hediye için paketlemektir."
+  },
+  {
+    "id": 264,
+    "category": "Diyalog",
+    "question": "A client reports an unexplained charge. Promise to investigate. Choose the best response.",
+    "options": [
+      "Please keep me posted.",
+      "I’ll look into it.",
+      "I’ll take it from here.",
+      "Let’s call it a day."
+    ],
+    "answer": "B",
+    "translation": "Konuyu araştıracağım.",
+    "promptTr": "Müşteri açıklanamayan bir ücret bildiriyor. Araştıracağınıza söz verin.",
+    "explanation": "Look into incelemek anlamındadır."
+  },
+  {
+    "id": 265,
+    "category": "Diyalog",
+    "question": "A friend wants to share news. Signal that you are ready to listen. Choose the best response.",
+    "options": [
+      "I’m all ears.",
+      "Let me finish my thought.",
+      "Could you be more specific?",
+      "Let’s agree to disagree."
+    ],
+    "answer": "A",
+    "translation": "Can kulağıyla dinliyorum.",
+    "promptTr": "Arkadaşınız haber paylaşmak istiyor. Dinlemeye hazır olduğunuzu belirtin.",
+    "explanation": "All ears dikkatle dinlemeye hazır olmayı ifade eder."
+  },
+  {
+    "id": 266,
+    "category": "Diyalog",
+    "question": "Ask how much time you will spend between connecting flights. Choose the best response.",
+    "options": [
+      "Where do I change trains?",
+      "Is this seat reserved?",
+      "Could I have an aisle seat?",
+      "How long is the stopover?"
+    ],
+    "answer": "D",
+    "translation": "Aktarma bekleme süresi ne kadar?",
+    "promptTr": "Bağlantılı uçuşlar arasında ne kadar zaman geçireceğinizi sorun.",
+    "explanation": "How long süreyi sorar."
+  },
+  {
+    "id": 267,
+    "category": "Diyalog",
+    "question": "You are about to board a plane. Offer to return the call later. Choose the best response.",
+    "options": [
+      "Would you like me to call you back?",
+      "Could you hold the line?",
+      "Could you put me through to sales?",
+      "May I take a message?"
+    ],
+    "answer": "A",
+    "translation": "Sizi geri aramamı ister misiniz?",
+    "promptTr": "Uçağa binmek üzeresiniz. Daha sonra geri aramayı teklif edin.",
+    "explanation": "Call back daha sonra tekrar aramaktır."
+  },
+  {
+    "id": 268,
+    "category": "Diyalog",
+    "question": "You have arranged not to work today for personal reasons. Choose the best response.",
+    "options": [
+      "I’m taking the day off.",
+      "I’m running late.",
+      "I’m caught up now.",
+      "I’m ahead of schedule."
+    ],
+    "answer": "A",
+    "translation": "Bugün izin kullanıyorum.",
+    "promptTr": "Kişisel nedenlerle bugün çalışmamak üzere izin aldınız.",
+    "explanation": "Day off çalışılmayan izin günüdür."
+  },
+  {
+    "id": 269,
+    "category": "Diyalog",
+    "question": "A teammate saved you hours of work. Thank them by promising to return the favor. Choose the best response.",
+    "options": [
+      "Please go ahead.",
+      "Let me make it up to you.",
+      "No harm done.",
+      "I owe you one."
+    ],
+    "answer": "D",
+    "translation": "Sana bir iyilik borçluyum.",
+    "promptTr": "Ekip arkadaşınız size saatler kazandırdı. Karşılığını vermeyi vadederek teşekkür edin.",
+    "explanation": "Owe you one yapılan iyiliğe karşılık verme niyetini gösterir."
+  },
+  {
+    "id": 270,
+    "category": "Diyalog",
+    "question": "You like a coat and want to see how it fits before buying. Choose the best response.",
+    "options": [
+      "Do you have the next size up?",
+      "Could I have a refund?",
+      "Does it come in navy?",
+      "Could I try this on?"
+    ],
+    "answer": "D",
+    "translation": "Bunu deneyebilir miyim?",
+    "promptTr": "Bir paltoyu beğendiniz. Satın almadan önce üzerinizde görmek istiyorsunuz.",
+    "explanation": "Try on giysiyi denemektir."
+  },
+  {
+    "id": 271,
+    "category": "Diyalog",
+    "question": "Your train is delayed and you will miss the start. Warn the host. Choose the best response.",
+    "options": [
+      "I’m running late.",
+      "I’m ahead of schedule.",
+      "I’m taking the day off.",
+      "I’m caught up now."
+    ],
+    "answer": "A",
+    "translation": "Gecikiyorum.",
+    "promptTr": "Tren gecikti, başlangıcı kaçıracaksınız. Ev sahibine haber verin.",
+    "explanation": "Running late beklenen saatten geride olmayı ifade eder."
+  },
+  {
+    "id": 272,
+    "category": "Diyalog",
+    "question": "You need ten seconds to find a record. Ask the caller to stay connected. Choose the best response.",
+    "options": [
+      "Would you like me to call you back?",
+      "Could you hold the line?",
+      "May I take a message?",
+      "Could you put me through to sales?"
+    ],
+    "answer": "B",
+    "translation": "Hatta bekler misiniz?",
+    "promptTr": "Kaydı bulmak için on saniyeye ihtiyacınız var. Arayandan hatta kalmasını isteyin.",
+    "explanation": "Hold the line bağlantıyı kesmeden beklemektir."
+  },
+  {
+    "id": 273,
+    "category": "Diyalog",
+    "question": "Your manager is away. Offer to write down the caller’s request. Choose the best response.",
+    "options": [
+      "May I take a message?",
+      "Would you like me to call you back?",
+      "Could you hold the line?",
+      "Could you put me through to sales?"
+    ],
+    "answer": "A",
+    "translation": "Mesajınızı alabilir miyim?",
+    "promptTr": "Müdürünüz dışarıda. Arayanın talebini not almayı teklif edin.",
+    "explanation": "Take a message arayanın iletmek istediğini kaydetmektir."
+  },
+  {
+    "id": 274,
+    "category": "Diyalog",
+    "question": "You missed the opening scene. Ask to watch the film again from the beginning. Choose the best response.",
+    "options": [
+      "Could you switch it off?",
+      "Could you start it over?",
+      "Could you turn it down?",
+      "Could you turn it up?"
+    ],
+    "answer": "B",
+    "translation": "Baştan başlatır mısınız?",
+    "promptTr": "Açılış sahnesini kaçırdınız. Filmi baştan izlemeyi isteyin.",
+    "explanation": "Start over en başa dönmektir."
+  },
+  {
+    "id": 275,
+    "category": "Diyalog",
+    "question": "Before leaving a tip, check if the restaurant has already added a charge. Choose the best response.",
+    "options": [
+      "I’ll pick up the bill.",
+      "Could we have separate checks?",
+      "Is service included?",
+      "Shall we split it evenly?"
+    ],
+    "answer": "C",
+    "translation": "Servis ücreti dahil mi?",
+    "promptTr": "Bahşiş bırakmadan önce restoranın hizmet ücreti ekleyip eklemediğini sorun.",
+    "explanation": "Included ücretin toplamda bulunup bulunmadığını sorar."
+  },
+  {
+    "id": 276,
+    "category": "Diyalog",
+    "question": "As a cashier, ask a customer for proof of purchase before an exchange. Choose the best response.",
+    "options": [
+      "Can I pay in installments?",
+      "May I see the receipt?",
+      "Could you gift-wrap it?",
+      "I’m just browsing."
+    ],
+    "answer": "B",
+    "translation": "Fişi görebilir miyim?",
+    "promptTr": "Kasiyer olarak değişim öncesi müşteriden satın alma belgesini isteyin.",
+    "explanation": "Receipt satın almayı gösteren belgedir."
+  },
+  {
+    "id": 277,
+    "category": "Diyalog",
+    "question": "You want to stand up frequently without disturbing other passengers. Choose the best response.",
+    "options": [
+      "Is this seat reserved?",
+      "How long is the stopover?",
+      "Where do I change trains?",
+      "Could I have an aisle seat?"
+    ],
+    "answer": "D",
+    "translation": "Koridor tarafında koltuk alabilir miyim?",
+    "promptTr": "Diğer yolcuları rahatsız etmeden sık sık kalkmak istiyorsunuz.",
+    "explanation": "Aisle koridora doğrudan erişim sağlar."
+  },
+  {
+    "id": 278,
+    "category": "Diyalog",
+    "question": "You forgot to water the plants. Admit that you completely forgot. Choose the best response.",
+    "options": [
+      "It’s on the tip of my tongue.",
+      "It rings a bell.",
+      "It’s news to me.",
+      "It slipped my mind."
+    ],
+    "answer": "D",
+    "translation": "Aklımdan çıkmış.",
+    "promptTr": "Bitkileri sulamayı unuttunuz. Tamamen unuttuğunuzu kabul edin.",
+    "explanation": "Slip one’s mind yapılacak bir şeyi unutmayı anlatır."
+  },
+  {
+    "id": 279,
+    "category": "Diyalog",
+    "question": "It is your sister’s birthday. Offer to pay for everyone. Choose the best response.",
+    "options": [
+      "Shall we split it evenly?",
+      "Is service included?",
+      "I’ll pick up the bill.",
+      "Could we have separate checks?"
+    ],
+    "answer": "C",
+    "translation": "Hesabı ben öderim.",
+    "promptTr": "Kız kardeşinizin doğum günü. Herkesin hesabını ödemeyi teklif edin.",
+    "explanation": "Pick up the bill tüm hesabı üstlenir."
+  },
+  {
+    "id": 280,
+    "category": "Diyalog",
+    "question": "A colleague has done the first half. Offer to handle the remaining work yourself. Choose the best response.",
+    "options": [
+      "I’ll look into it.",
+      "Please keep me posted.",
+      "I’ll take it from here.",
+      "Let’s call it a day."
+    ],
+    "answer": "C",
+    "translation": "Bundan sonrasını ben hallederim.",
+    "promptTr": "Bir meslektaşınız ilk yarıyı bitirdi. Kalan kısmı siz üstlenin.",
+    "explanation": "Take it from here sorumluluğu devralmaktır."
+  },
+  {
+    "id": 281,
+    "category": "Diyalog",
+    "question": "You finished Tuesday’s tasks on Monday. Describe your progress. Choose the best response.",
+    "options": [
+      "I’m ahead of schedule.",
+      "I’m running late.",
+      "I’m caught up now.",
+      "I’m taking the day off."
+    ],
+    "answer": "A",
+    "translation": "Programın ilerisindeyim.",
+    "promptTr": "Salı gününün işlerini pazartesi bitirdiniz. İlerlemenizi anlatın.",
+    "explanation": "Ahead of schedule işin beklenenden erken ilerlediğini anlatır."
+  },
+  {
+    "id": 282,
+    "category": "Diyalog",
+    "question": "A surname sounds familiar, but you cannot place it. Choose the best response.",
+    "options": [
+      "It’s on the tip of my tongue.",
+      "It slipped my mind.",
+      "It’s news to me.",
+      "It rings a bell."
+    ],
+    "answer": "D",
+    "translation": "Bir yerden tanıdık geliyor.",
+    "promptTr": "Bir soyadı tanıdık geliyor ama nereden olduğunu çıkaramıyorsunuz.",
+    "explanation": "Ring a bell belirsiz bir tanıdıklık hissidir."
+  },
+  {
+    "id": 283,
+    "category": "Diyalog",
+    "question": "Your neighbor has missed the bus. Offer to drive her home. Choose the best response.",
+    "options": [
+      "Could you drop me off here?",
+      "Let’s take a shortcut.",
+      "I’ll give you a lift.",
+      "I’ll meet you halfway."
+    ],
+    "answer": "C",
+    "translation": "Seni arabayla bırakırım.",
+    "promptTr": "Komşunuz otobüsü kaçırdı. Onu eve bırakmayı teklif edin.",
+    "explanation": "Give someone a lift araçla götürmektir."
+  },
+  {
+    "id": 284,
+    "category": "Diyalog",
+    "question": "Four friends want to pay exactly a quarter each. Make a suggestion. Choose the best response.",
+    "options": [
+      "Could we have separate checks?",
+      "Shall we split it evenly?",
+      "I’ll pick up the bill.",
+      "Is service included?"
+    ],
+    "answer": "B",
+    "translation": "Eşit bölüşelim mi?",
+    "promptTr": "Dört arkadaş dörtte birer pay ödemek istiyor. Öneride bulunun.",
+    "explanation": "Evenly eşit miktarları gösterir."
+  },
+  {
+    "id": 285,
+    "category": "Diyalog",
+    "question": "The television is on in an empty room. Request that it be powered down completely. Choose the best response.",
+    "options": [
+      "Could you start it over?",
+      "Could you switch it off?",
+      "Could you turn it down?",
+      "Could you turn it up?"
+    ],
+    "answer": "B",
+    "translation": "Kapatır mısınız?",
+    "promptTr": "Boş odada televizyon açık. Tamamen kapatılmasını isteyin.",
+    "explanation": "Switch off cihazı kapatır."
+  },
+  {
+    "id": 286,
+    "category": "Diyalog",
+    "question": "Decline a dinner invitation because you will be away. Choose the best response.",
+    "options": [
+      "I’m afraid I can’t make it.",
+      "Can I get back to you tomorrow?",
+      "Could we bring it forward?",
+      "Count me in."
+    ],
+    "answer": "A",
+    "translation": "Ne yazık ki gelemeyeceğim.",
+    "promptTr": "Şehir dışında olacağınız için akşam yemeği davetini reddedin.",
+    "explanation": "Can’t make it katılamayacağınızı bildirir."
+  },
+  {
+    "id": 287,
+    "category": "Diyalog",
+    "question": "The kettle is faulty. You want your money back instead of another kettle. Choose the best response.",
+    "options": [
+      "Could I try this on?",
+      "Could I have a refund?",
+      "Do you have the next size up?",
+      "Does it come in navy?"
+    ],
+    "answer": "B",
+    "translation": "Para iadesi alabilir miyim?",
+    "promptTr": "Su ısıtıcısı arızalı. Değişim yerine paranızı istiyorsunuz.",
+    "explanation": "Refund ödenen tutarın geri verilmesidir."
+  },
+  {
+    "id": 288,
+    "category": "Diyalog",
+    "question": "There is an empty seat but you are unsure if someone has booked it. Choose the best response.",
+    "options": [
+      "How long is the stopover?",
+      "Is this seat reserved?",
+      "Could I have an aisle seat?",
+      "Where do I change trains?"
+    ],
+    "answer": "B",
+    "translation": "Bu koltuk rezerve mi?",
+    "promptTr": "Boş bir koltuk var ama birinin ayırtıp ayırtmadığını bilmiyorsunuz.",
+    "explanation": "Reserved önceden ayrılmış demektir."
+  },
+  {
+    "id": 289,
+    "category": "Diyalog",
+    "question": "Someone apologizes for spilling water on an empty plastic tray. Reassure them that nothing was damaged. Choose the best response.",
+    "options": [
+      "No harm done.",
+      "Let me make it up to you.",
+      "I owe you one.",
+      "Please go ahead."
+    ],
+    "answer": "A",
+    "translation": "Bir zarar olmadı.",
+    "promptTr": "Biri boş plastik tepsiye su döktüğü için özür diliyor. Zarar olmadığını söyleyin.",
+    "explanation": "No harm done olayın olumsuz sonucu olmadığını ifade eder."
+  },
+  {
+    "id": 290,
+    "category": "Diyalog",
+    "question": "Your friend lives far away. Suggest meeting at a point equally distant from both homes. Choose the best response.",
+    "options": [
+      "I’ll meet you halfway.",
+      "I’ll give you a lift.",
+      "Let’s take a shortcut.",
+      "Could you drop me off here?"
+    ],
+    "answer": "A",
+    "translation": "Yolun ortasında buluşalım.",
+    "promptTr": "Arkadaşınız uzakta oturuyor. İki eve eşit uzaklıkta bir yerde buluşmayı önerin.",
+    "explanation": "Halfway iki noktanın ortasıdır."
+  },
+  {
+    "id": 291,
+    "category": "Diyalog",
+    "question": "You can barely hear the podcast. Ask for more volume. Choose the best response.",
+    "options": [
+      "Could you turn it down?",
+      "Could you switch it off?",
+      "Could you turn it up?",
+      "Could you start it over?"
+    ],
+    "answer": "C",
+    "translation": "Sesini açar mısınız?",
+    "promptTr": "Podcasti zor duyuyorsunuz. Sesin artırılmasını isteyin.",
+    "explanation": "Turn up ses düzeyini artırır."
+  },
+  {
+    "id": 292,
+    "category": "Diyalog",
+    "question": "You want to spread the cost of a sofa over six months. Choose the best response.",
+    "options": [
+      "Can I pay in installments?",
+      "May I see the receipt?",
+      "Could you gift-wrap it?",
+      "I’m just browsing."
+    ],
+    "answer": "A",
+    "translation": "Taksitle ödeyebilir miyim?",
+    "promptTr": "Kanepenin maliyetini altı aya yaymak istiyorsunuz.",
+    "explanation": "Installments ödemenin bölündüğü taksitlerdir."
+  },
+  {
+    "id": 293,
+    "category": "Diyalog",
+    "question": "Neither side will change its mind. Suggest ending the argument respectfully. Choose the best response.",
+    "options": [
+      "Let’s agree to disagree.",
+      "I’m all ears.",
+      "Let me finish my thought.",
+      "Could you be more specific?"
+    ],
+    "answer": "A",
+    "translation": "Farklı düşündüğümüzü kabul edelim.",
+    "promptTr": "Taraflar fikir değiştirmeyecek. Tartışmayı saygıyla bitirmeyi önerin.",
+    "explanation": "Agree to disagree anlaşmazlığı kabul ederek tartışmayı kapatır."
+  },
+  {
+    "id": 294,
+    "category": "Diyalog",
+    "question": "A shop assistant offers help, but you only want to look around. Choose the best response.",
+    "options": [
+      "Could you gift-wrap it?",
+      "May I see the receipt?",
+      "I’m just browsing.",
+      "Can I pay in installments?"
+    ],
+    "answer": "C",
+    "translation": "Sadece bakıyorum.",
+    "promptTr": "Satış görevlisi yardım öneriyor ama siz yalnızca bakmak istiyorsunuz.",
+    "explanation": "Browsing satın alma kararı vermeden bakmaktır."
+  },
+  {
+    "id": 295,
+    "category": "Diyalog",
+    "question": "Each guest wants a bill listing only their own order. Choose the best response.",
+    "options": [
+      "Could we have separate checks?",
+      "I’ll pick up the bill.",
+      "Shall we split it evenly?",
+      "Is service included?"
+    ],
+    "answer": "A",
+    "translation": "Ayrı hesap alabilir miyiz?",
+    "promptTr": "Her konuk yalnızca kendi siparişini gösteren bir hesap istiyor.",
+    "explanation": "Separate checks her kişinin kendi siparişini ödemesini sağlar."
+  },
+  {
+    "id": 296,
+    "category": "Diyalog",
+    "question": "You know the actor’s name and feel you are seconds away from saying it. Choose the best response.",
+    "options": [
+      "It slipped my mind.",
+      "It rings a bell.",
+      "It’s on the tip of my tongue.",
+      "It’s news to me."
+    ],
+    "answer": "C",
+    "translation": "Dilimin ucunda.",
+    "promptTr": "Oyuncunun adını biliyorsunuz ve söylemek üzeresiniz.",
+    "explanation": "Tip of my tongue anlık hatırlama zorluğunu anlatır."
+  },
+  {
+    "id": 297,
+    "category": "Diyalog",
+    "question": "A colleague interrupts you halfway through a sentence. Ask to complete your point. Choose the best response.",
+    "options": [
+      "I’m all ears.",
+      "Let me finish my thought.",
+      "Could you be more specific?",
+      "Let’s agree to disagree."
+    ],
+    "answer": "B",
+    "translation": "Düşüncemi bitireyim.",
+    "promptTr": "Bir meslektaşınız sözünüzü kesti. Düşüncenizi tamamlamak için izin isteyin.",
+    "explanation": "Finish my thought sözü tamamlamaya yöneliktir."
+  },
+  {
+    "id": 298,
+    "category": "Diyalog",
+    "question": "Your friends are organizing a beach cleanup. Confirm enthusiastically that you will join. Choose the best response.",
+    "options": [
+      "Can I get back to you tomorrow?",
+      "Count me in.",
+      "Could we bring it forward?",
+      "I’m afraid I can’t make it."
+    ],
+    "answer": "B",
+    "translation": "Ben de varım.",
+    "promptTr": "Arkadaşlarınız sahil temizliği düzenliyor. Heyecanla katılacağınızı belirtin.",
+    "explanation": "Count me in kesin katılım bildirir."
+  },
+  {
+    "id": 299,
+    "category": "Diyalog",
+    "question": "You are in a taxi and have reached the corner where you want to get out. Choose the best response.",
+    "options": [
+      "Could you drop me off here?",
+      "I’ll give you a lift.",
+      "I’ll meet you halfway.",
+      "Let’s take a shortcut."
+    ],
+    "answer": "A",
+    "translation": "Beni burada indirebilir misiniz?",
+    "promptTr": "Taksidesiniz ve inmek istediğiniz köşeye geldiniz.",
+    "explanation": "Drop off yolcuyu araçtan indirmektir."
+  },
+  {
+    "id": 300,
+    "category": "Diyalog",
+    "question": "You have reached reception and need the sales team. Choose the best response.",
+    "options": [
+      "Would you like me to call you back?",
+      "Could you put me through to sales?",
+      "May I take a message?",
+      "Could you hold the line?"
+    ],
+    "answer": "B",
+    "translation": "Beni satışa bağlar mısınız?",
+    "promptTr": "Santrale ulaştınız ve satış ekibine bağlanmak istiyorsunuz.",
+    "explanation": "Put through telefonda başka birine bağlamak anlamındadır."
+  },
+  {
+    "id": 301,
+    "category": "Okuma",
+    "question": "A pottery school offered a discount for online bookings in May. Its evening classes filled up, but morning attendance barely changed. A poll revealed that most evening students worked during the day. The school will test a Saturday morning class in July before offering any further discounts.\n\nWho qualified for the discount?",
+    "options": [
+      "Online customers",
+      "Only returning students",
+      "Only employees",
+      "All weekend visitors"
+    ],
+    "answer": "A",
+    "translation": "İnternetten kayıt yaptıranlar",
+    "promptTr": "Bir seramik okulu mayısta çevrim içi kayıtlara indirim yaptı. Akşam sınıfları doldu ama sabah katılımı pek değişmedi. Ankette akşam öğrencilerinin çoğunun gündüz çalıştığı görüldü. Okul başka indirim yapmadan önce temmuzda cumartesi sabahı dersi deneyecek.\n\nKimler indirimden yararlanabildi?",
+    "explanation": "Koşul kayıt yöntemiydi."
+  },
+  {
+    "id": 302,
+    "category": "Okuma",
+    "question": "A pottery school offered a discount for online bookings in May. Its evening classes filled up, but morning attendance barely changed. A poll revealed that most evening students worked during the day. The school will test a Saturday morning class in July before offering any further discounts.\n\nWhich sessions reached capacity?",
+    "options": [
+      "Saturday workshops",
+      "Morning classes",
+      "All sessions",
+      "Evening classes"
+    ],
+    "answer": "D",
+    "translation": "Akşam dersleri",
+    "promptTr": "Bir seramik okulu mayısta çevrim içi kayıtlara indirim yaptı. Akşam sınıfları doldu ama sabah katılımı pek değişmedi. Ankette akşam öğrencilerinin çoğunun gündüz çalıştığı görüldü. Okul başka indirim yapmadan önce temmuzda cumartesi sabahı dersi deneyecek.\n\nHangi seanslar doldu?",
+    "explanation": "Filled up boş yer kalmadığını anlatır."
+  },
+  {
+    "id": 303,
+    "category": "Okuma",
+    "question": "A pottery school offered a discount for online bookings in May. Its evening classes filled up, but morning attendance barely changed. A poll revealed that most evening students worked during the day. The school will test a Saturday morning class in July before offering any further discounts.\n\nWhat does “barely changed” mean?",
+    "options": [
+      "Fell sharply",
+      "Changed very little",
+      "Doubled",
+      "Ended entirely"
+    ],
+    "answer": "B",
+    "translation": "Çok az değişti",
+    "promptTr": "Bir seramik okulu mayısta çevrim içi kayıtlara indirim yaptı. Akşam sınıfları doldu ama sabah katılımı pek değişmedi. Ankette akşam öğrencilerinin çoğunun gündüz çalıştığı görüldü. Okul başka indirim yapmadan önce temmuzda cumartesi sabahı dersi deneyecek.\n\nBarely changed ne demek?",
+    "explanation": "Barely çok sınırlı değişim bildirir."
+  },
+  {
+    "id": 304,
+    "category": "Okuma",
+    "question": "A pottery school offered a discount for online bookings in May. Its evening classes filled up, but morning attendance barely changed. A poll revealed that most evening students worked during the day. The school will test a Saturday morning class in July before offering any further discounts.\n\nWhy might Saturday help?",
+    "options": [
+      "Clay costs less then.",
+      "The rooms are bigger.",
+      "Workers may be free then.",
+      "Online booking ends then."
+    ],
+    "answer": "C",
+    "translation": "Çalışanlar o gün müsait olabilir.",
+    "promptTr": "Bir seramik okulu mayısta çevrim içi kayıtlara indirim yaptı. Akşam sınıfları doldu ama sabah katılımı pek değişmedi. Ankette akşam öğrencilerinin çoğunun gündüz çalıştığı görüldü. Okul başka indirim yapmadan önce temmuzda cumartesi sabahı dersi deneyecek.\n\nCumartesi neden işe yarayabilir?",
+    "explanation": "Ankette gündüz çalışmanın ders seçimiyle ilişkisi görülüyor."
+  },
+  {
+    "id": 305,
+    "category": "Okuma",
+    "question": "A pottery school offered a discount for online bookings in May. Its evening classes filled up, but morning attendance barely changed. A poll revealed that most evening students worked during the day. The school will test a Saturday morning class in July before offering any further discounts.\n\nWhat comes before another price cut?",
+    "options": [
+      "A May closure",
+      "A building extension",
+      "A teacher exchange",
+      "A July trial"
+    ],
+    "answer": "D",
+    "translation": "Temmuzda bir deneme",
+    "promptTr": "Bir seramik okulu mayısta çevrim içi kayıtlara indirim yaptı. Akşam sınıfları doldu ama sabah katılımı pek değişmedi. Ankette akşam öğrencilerinin çoğunun gündüz çalıştığı görüldü. Okul başka indirim yapmadan önce temmuzda cumartesi sabahı dersi deneyecek.\n\nYeni indirimden önce ne yapılacak?",
+    "explanation": "Before sözcüğü işlem sırasını gösterir."
+  },
+  {
+    "id": 306,
+    "category": "Okuma",
+    "question": "A wildlife group counted foxes using cameras along forest trails. In autumn the cameras recorded fewer animals. Volunteers later discovered that fallen branches had blocked several lenses. Rather than comparing the raw totals, they excluded the affected cameras and reviewed images from the remaining sites. The apparent decline almost disappeared.\n\nWhat did the group monitor?",
+    "options": [
+      "Volunteers",
+      "Birds",
+      "Trees",
+      "Foxes"
+    ],
+    "answer": "D",
+    "translation": "Tilkileri",
+    "promptTr": "Bir grup orman yollarındaki kameralarla tilkileri saydı. Sonbaharda daha az hayvan kaydedildi. Gönüllüler düşen dalların bazı mercekleri kapattığını gördü. Grup ham toplamları karşılaştırmak yerine etkilenen kameraları çıkarıp diğer görüntüleri inceledi. Görünürdeki düşüş neredeyse kayboldu.\n\nGrup neyi izledi?",
+    "explanation": "İlk cümle sayılan hayvanı belirtir."
+  },
+  {
+    "id": 307,
+    "category": "Okuma",
+    "question": "A wildlife group counted foxes using cameras along forest trails. In autumn the cameras recorded fewer animals. Volunteers later discovered that fallen branches had blocked several lenses. Rather than comparing the raw totals, they excluded the affected cameras and reviewed images from the remaining sites. The apparent decline almost disappeared.\n\nWhen did the count fall?",
+    "options": [
+      "In autumn",
+      "In summer",
+      "In winter",
+      "In spring"
+    ],
+    "answer": "A",
+    "translation": "Sonbaharda",
+    "promptTr": "Bir grup orman yollarındaki kameralarla tilkileri saydı. Sonbaharda daha az hayvan kaydedildi. Gönüllüler düşen dalların bazı mercekleri kapattığını gördü. Grup ham toplamları karşılaştırmak yerine etkilenen kameraları çıkarıp diğer görüntüleri inceledi. Görünürdeki düşüş neredeyse kayboldu.\n\nSayı ne zaman düştü?",
+    "explanation": "In autumn ilk düşüşü tarihlendirir."
+  },
+  {
+    "id": 308,
+    "category": "Okuma",
+    "question": "A wildlife group counted foxes using cameras along forest trails. In autumn the cameras recorded fewer animals. Volunteers later discovered that fallen branches had blocked several lenses. Rather than comparing the raw totals, they excluded the affected cameras and reviewed images from the remaining sites. The apparent decline almost disappeared.\n\nWhat limited visibility?",
+    "options": [
+      "Low batteries",
+      "Thick mist",
+      "Heavy snow",
+      "Fallen branches"
+    ],
+    "answer": "D",
+    "translation": "Düşen dallar",
+    "promptTr": "Bir grup orman yollarındaki kameralarla tilkileri saydı. Sonbaharda daha az hayvan kaydedildi. Gönüllüler düşen dalların bazı mercekleri kapattığını gördü. Grup ham toplamları karşılaştırmak yerine etkilenen kameraları çıkarıp diğer görüntüleri inceledi. Görünürdeki düşüş neredeyse kayboldu.\n\nGörüşü ne kısıtladı?",
+    "explanation": "Dallar mercekleri kapatmıştı."
+  },
+  {
+    "id": 309,
+    "category": "Okuma",
+    "question": "A wildlife group counted foxes using cameras along forest trails. In autumn the cameras recorded fewer animals. Volunteers later discovered that fallen branches had blocked several lenses. Rather than comparing the raw totals, they excluded the affected cameras and reviewed images from the remaining sites. The apparent decline almost disappeared.\n\nWhat does “they” refer to in “they excluded”?",
+    "options": [
+      "The people conducting the count",
+      "The lenses",
+      "The foxes",
+      "The trails"
+    ],
+    "answer": "A",
+    "translation": "Sayımı yapanlar",
+    "promptTr": "Bir grup orman yollarındaki kameralarla tilkileri saydı. Sonbaharda daha az hayvan kaydedildi. Gönüllüler düşen dalların bazı mercekleri kapattığını gördü. Grup ham toplamları karşılaştırmak yerine etkilenen kameraları çıkarıp diğer görüntüleri inceledi. Görünürdeki düşüş neredeyse kayboldu.\n\nÇıkaranlar kimlerdi?",
+    "explanation": "Veriyi inceleme kararını araştırmayı yapan kişiler aldı."
+  },
+  {
+    "id": 310,
+    "category": "Okuma",
+    "question": "A wildlife group counted foxes using cameras along forest trails. In autumn the cameras recorded fewer animals. Volunteers later discovered that fallen branches had blocked several lenses. Rather than comparing the raw totals, they excluded the affected cameras and reviewed images from the remaining sites. The apparent decline almost disappeared.\n\nWhich interpretation is best supported?",
+    "options": [
+      "Equipment obstruction distorted the count.",
+      "The forest doubled in size.",
+      "All cameras stopped working.",
+      "Foxes left the forest permanently."
+    ],
+    "answer": "A",
+    "translation": "Görüş engeli sayımı çarpıttı.",
+    "promptTr": "Bir grup orman yollarındaki kameralarla tilkileri saydı. Sonbaharda daha az hayvan kaydedildi. Gönüllüler düşen dalların bazı mercekleri kapattığını gördü. Grup ham toplamları karşılaştırmak yerine etkilenen kameraları çıkarıp diğer görüntüleri inceledi. Görünürdeki düşüş neredeyse kayboldu.\n\nHangi yorum en güçlü desteğe sahip?",
+    "explanation": "Sorunlu kameralar çıkarılınca fark neredeyse kayboldu."
+  },
+  {
+    "id": 311,
+    "category": "Okuma",
+    "question": "A publisher printed a novel in two editions with identical text. One had larger type and wider margins. Readers of that edition took longer to turn each page but remembered more details a week later. Since they also had more time to read, the editor is planning a trial with equal reading periods.\n\nWhat stayed the same?",
+    "options": [
+      "The margins",
+      "The wording",
+      "The reading time",
+      "The type size"
+    ],
+    "answer": "B",
+    "translation": "Metnin sözcükleri",
+    "promptTr": "Bir yayınevi aynı romanı iki baskıda yayımladı. Birinde yazı daha büyük, kenarlar daha genişti. Bu baskıyı okuyanlar sayfaları daha yavaş çevirdi ancak bir hafta sonra daha çok ayrıntı hatırladı. Daha fazla okuma süreleri de olduğu için editör eşit süreli deneme planlıyor.\n\nNe aynı kaldı?",
+    "explanation": "Identical text metnin değişmediğini bildirir."
+  },
+  {
+    "id": 312,
+    "category": "Okuma",
+    "question": "A publisher printed a novel in two editions with identical text. One had larger type and wider margins. Readers of that edition took longer to turn each page but remembered more details a week later. Since they also had more time to read, the editor is planning a trial with equal reading periods.\n\nWhich edition had wider margins?",
+    "options": [
+      "The small-print one",
+      "Neither edition",
+      "Both equally",
+      "The large-print one"
+    ],
+    "answer": "D",
+    "translation": "Büyük yazılı baskı",
+    "promptTr": "Bir yayınevi aynı romanı iki baskıda yayımladı. Birinde yazı daha büyük, kenarlar daha genişti. Bu baskıyı okuyanlar sayfaları daha yavaş çevirdi ancak bir hafta sonra daha çok ayrıntı hatırladı. Daha fazla okuma süreleri de olduğu için editör eşit süreli deneme planlıyor.\n\nHangi baskıda kenarlar daha genişti?",
+    "explanation": "İki tasarım özelliği aynı baskıya aittir."
+  },
+  {
+    "id": 313,
+    "category": "Okuma",
+    "question": "A publisher printed a novel in two editions with identical text. One had larger type and wider margins. Readers of that edition took longer to turn each page but remembered more details a week later. Since they also had more time to read, the editor is planning a trial with equal reading periods.\n\nWhen was recall compared?",
+    "options": [
+      "A week later",
+      "Within an hour",
+      "After a month",
+      "Before reading"
+    ],
+    "answer": "A",
+    "translation": "Bir hafta sonra",
+    "promptTr": "Bir yayınevi aynı romanı iki baskıda yayımladı. Birinde yazı daha büyük, kenarlar daha genişti. Bu baskıyı okuyanlar sayfaları daha yavaş çevirdi ancak bir hafta sonra daha çok ayrıntı hatırladı. Daha fazla okuma süreleri de olduğu için editör eşit süreli deneme planlıyor.\n\nHatırlama ne zaman karşılaştırıldı?",
+    "explanation": "A week later zaman bilgisini verir."
+  },
+  {
+    "id": 314,
+    "category": "Okuma",
+    "question": "A publisher printed a novel in two editions with identical text. One had larger type and wider margins. Readers of that edition took longer to turn each page but remembered more details a week later. Since they also had more time to read, the editor is planning a trial with equal reading periods.\n\nWhat is the editor trying to control?",
+    "options": [
+      "The publication date",
+      "The number of novels",
+      "The language of translation",
+      "Time spent reading"
+    ],
+    "answer": "D",
+    "translation": "Okuma süresini",
+    "promptTr": "Bir yayınevi aynı romanı iki baskıda yayımladı. Birinde yazı daha büyük, kenarlar daha genişti. Bu baskıyı okuyanlar sayfaları daha yavaş çevirdi ancak bir hafta sonra daha çok ayrıntı hatırladı. Daha fazla okuma süreleri de olduğu için editör eşit süreli deneme planlıyor.\n\nEditör neyi sabitlemek istiyor?",
+    "explanation": "Equal reading periods süreleri eşitler."
+  },
+  {
+    "id": 315,
+    "category": "Okuma",
+    "question": "A publisher printed a novel in two editions with identical text. One had larger type and wider margins. Readers of that edition took longer to turn each page but remembered more details a week later. Since they also had more time to read, the editor is planning a trial with equal reading periods.\n\nWhat remains unclear?",
+    "options": [
+      "Whether layout alone improved recall",
+      "Whether readers turned pages",
+      "Whether the novel had two editions",
+      "Whether both texts were identical"
+    ],
+    "answer": "A",
+    "translation": "Hatırlamayı tek başına düzenin iyileştirip iyileştirmediği",
+    "promptTr": "Bir yayınevi aynı romanı iki baskıda yayımladı. Birinde yazı daha büyük, kenarlar daha genişti. Bu baskıyı okuyanlar sayfaları daha yavaş çevirdi ancak bir hafta sonra daha çok ayrıntı hatırladı. Daha fazla okuma süreleri de olduğu için editör eşit süreli deneme planlıyor.\n\nNe hâlâ belirsiz?",
+    "explanation": "Okuma süresi de değiştiği için tek neden belirlenemiyor."
+  },
+  {
+    "id": 316,
+    "category": "Okuma",
+    "question": "A village bus normally leaves at 7:40 and reaches the ferry at 8:10. On market days the trip takes fifteen minutes longer. The ferry departs at 8:20 and boarding closes five minutes earlier. Starting next month the bus will leave twenty minutes earlier on market days only.\n\nHow long is the ordinary trip?",
+    "options": [
+      "40 minutes",
+      "15 minutes",
+      "30 minutes",
+      "45 minutes"
+    ],
+    "answer": "C",
+    "translation": "30 dakika",
+    "promptTr": "Köy otobüsü normalde 7.40’ta çıkıp 8.10’da vapura varıyor. Pazar kurulan günlerde yolculuk on beş dakika uzuyor. Vapur 8.20’de kalkıyor ve biniş beş dakika önce kapanıyor. Gelecek aydan itibaren otobüs yalnızca pazar kurulan günlerde yirmi dakika erken çıkacak.\n\nNormal yolculuk ne kadar?",
+    "explanation": "7.40 ile 8.10 arasındaki fark yarım saattir."
+  },
+  {
+    "id": 317,
+    "category": "Okuma",
+    "question": "A village bus normally leaves at 7:40 and reaches the ferry at 8:10. On market days the trip takes fifteen minutes longer. The ferry departs at 8:20 and boarding closes five minutes earlier. Starting next month the bus will leave twenty minutes earlier on market days only.\n\nWhen does boarding end?",
+    "options": [
+      "8:10",
+      "8:15",
+      "8:20",
+      "8:05"
+    ],
+    "answer": "B",
+    "translation": "Saat 8.15",
+    "promptTr": "Köy otobüsü normalde 7.40’ta çıkıp 8.10’da vapura varıyor. Pazar kurulan günlerde yolculuk on beş dakika uzuyor. Vapur 8.20’de kalkıyor ve biniş beş dakika önce kapanıyor. Gelecek aydan itibaren otobüs yalnızca pazar kurulan günlerde yirmi dakika erken çıkacak.\n\nBiniş ne zaman biter?",
+    "explanation": "Kalkıştan beş dakika geriye gidilir."
+  },
+  {
+    "id": 318,
+    "category": "Okuma",
+    "question": "A village bus normally leaves at 7:40 and reaches the ferry at 8:10. On market days the trip takes fifteen minutes longer. The ferry departs at 8:20 and boarding closes five minutes earlier. Starting next month the bus will leave twenty minutes earlier on market days only.\n\nWhen does the bus currently arrive on market days?",
+    "options": [
+      "8:25",
+      "7:55",
+      "8:05",
+      "8:15"
+    ],
+    "answer": "A",
+    "translation": "Saat 8.25",
+    "promptTr": "Köy otobüsü normalde 7.40’ta çıkıp 8.10’da vapura varıyor. Pazar kurulan günlerde yolculuk on beş dakika uzuyor. Vapur 8.20’de kalkıyor ve biniş beş dakika önce kapanıyor. Gelecek aydan itibaren otobüs yalnızca pazar kurulan günlerde yirmi dakika erken çıkacak.\n\nPazar kurulan günlerde otobüs şu an kaçta varıyor?",
+    "explanation": "Normal varışa on beş dakika eklenir."
+  },
+  {
+    "id": 319,
+    "category": "Okuma",
+    "question": "A village bus normally leaves at 7:40 and reaches the ferry at 8:10. On market days the trip takes fifteen minutes longer. The ferry departs at 8:20 and boarding closes five minutes earlier. Starting next month the bus will leave twenty minutes earlier on market days only.\n\nWhat will the new market-day departure be?",
+    "options": [
+      "8:00",
+      "7:25",
+      "7:40",
+      "7:20"
+    ],
+    "answer": "D",
+    "translation": "Saat 7.20",
+    "promptTr": "Köy otobüsü normalde 7.40’ta çıkıp 8.10’da vapura varıyor. Pazar kurulan günlerde yolculuk on beş dakika uzuyor. Vapur 8.20’de kalkıyor ve biniş beş dakika önce kapanıyor. Gelecek aydan itibaren otobüs yalnızca pazar kurulan günlerde yirmi dakika erken çıkacak.\n\nPazar kurulan günlerde yeni çıkış saati ne olacak?",
+    "explanation": "Normal çıkıştan yirmi dakika çıkarılır."
+  },
+  {
+    "id": 320,
+    "category": "Okuma",
+    "question": "A village bus normally leaves at 7:40 and reaches the ferry at 8:10. On market days the trip takes fifteen minutes longer. The ferry departs at 8:20 and boarding closes five minutes earlier. Starting next month the bus will leave twenty minutes earlier on market days only.\n\nHow much time will passengers have before boarding closes under the new market schedule?",
+    "options": [
+      "20 minutes",
+      "None",
+      "5 minutes",
+      "10 minutes"
+    ],
+    "answer": "D",
+    "translation": "10 dakika",
+    "promptTr": "Köy otobüsü normalde 7.40’ta çıkıp 8.10’da vapura varıyor. Pazar kurulan günlerde yolculuk on beş dakika uzuyor. Vapur 8.20’de kalkıyor ve biniş beş dakika önce kapanıyor. Gelecek aydan itibaren otobüs yalnızca pazar kurulan günlerde yirmi dakika erken çıkacak.\n\nYeni pazar tarifesinde biniş kapanana kadar kaç dakika kalacak?",
+    "explanation": "7.20’den 45 dakika sonra 8.05 olur. Biniş 8.15’te kapanır."
+  },
+  {
+    "id": 321,
+    "category": "Okuma",
+    "question": "A hotel invited guests to reuse towels. The first sign stressed environmental benefits. A second sign stated that most previous guests had reused theirs. Reuse was higher with the second sign, but it appeared only in rooms for longer stays. The manager will rotate both signs among all rooms next month.\n\nWhat behavior did the hotel encourage?",
+    "options": [
+      "Booking longer stays",
+      "Changing rooms",
+      "Reusing towels",
+      "Leaving reviews"
+    ],
+    "answer": "C",
+    "translation": "Havluları yeniden kullanmak",
+    "promptTr": "Bir otel konuklardan havluları yeniden kullanmalarını istedi. İlk tabela çevresel faydaları, ikincisi önceki konukların çoğunun havluları yeniden kullandığını vurguladı. İkinci tabelada oran yüksekti ama bu tabela yalnızca uzun süreli konaklamalarda kullanıldı. Müdür gelecek ay iki tabelayı tüm odalarda dönüşümlü kullanacak.\n\nOtel hangi davranışı teşvik etti?",
+    "explanation": "İlk cümlede amaç belirtiliyor."
+  },
+  {
+    "id": 322,
+    "category": "Okuma",
+    "question": "A hotel invited guests to reuse towels. The first sign stressed environmental benefits. A second sign stated that most previous guests had reused theirs. Reuse was higher with the second sign, but it appeared only in rooms for longer stays. The manager will rotate both signs among all rooms next month.\n\nWhich message referred to other people’s behavior?",
+    "options": [
+      "Both signs",
+      "Neither sign",
+      "The first sign",
+      "The second sign"
+    ],
+    "answer": "D",
+    "translation": "İkinci tabela",
+    "promptTr": "Bir otel konuklardan havluları yeniden kullanmalarını istedi. İlk tabela çevresel faydaları, ikincisi önceki konukların çoğunun havluları yeniden kullandığını vurguladı. İkinci tabelada oran yüksekti ama bu tabela yalnızca uzun süreli konaklamalarda kullanıldı. Müdür gelecek ay iki tabelayı tüm odalarda dönüşümlü kullanacak.\n\nHangi mesaj başkalarının davranışından bahsetti?",
+    "explanation": "Önceki konuklardan ikinci mesaj söz ediyor."
+  },
+  {
+    "id": 323,
+    "category": "Okuma",
+    "question": "A hotel invited guests to reuse towels. The first sign stressed environmental benefits. A second sign stated that most previous guests had reused theirs. Reuse was higher with the second sign, but it appeared only in rooms for longer stays. The manager will rotate both signs among all rooms next month.\n\nWhat does “theirs” replace?",
+    "options": [
+      "The managers’ notices",
+      "The guests’ bookings",
+      "The hotel rooms",
+      "The guests’ towels"
+    ],
+    "answer": "D",
+    "translation": "Konukların havluları",
+    "promptTr": "Bir otel konuklardan havluları yeniden kullanmalarını istedi. İlk tabela çevresel faydaları, ikincisi önceki konukların çoğunun havluları yeniden kullandığını vurguladı. İkinci tabelada oran yüksekti ama bu tabela yalnızca uzun süreli konaklamalarda kullanıldı. Müdür gelecek ay iki tabelayı tüm odalarda dönüşümlü kullanacak.\n\nTheirs hangi ifadenin yerini alıyor?",
+    "explanation": "İyelik zamiri tekrar edilen nesneyi karşılar."
+  },
+  {
+    "id": 324,
+    "category": "Okuma",
+    "question": "A hotel invited guests to reuse towels. The first sign stressed environmental benefits. A second sign stated that most previous guests had reused theirs. Reuse was higher with the second sign, but it appeared only in rooms for longer stays. The manager will rotate both signs among all rooms next month.\n\nWhich difference complicates the comparison?",
+    "options": [
+      "Length of stay",
+      "Towel color",
+      "Room price",
+      "Staff numbers"
+    ],
+    "answer": "A",
+    "translation": "Konaklama süresi",
+    "promptTr": "Bir otel konuklardan havluları yeniden kullanmalarını istedi. İlk tabela çevresel faydaları, ikincisi önceki konukların çoğunun havluları yeniden kullandığını vurguladı. İkinci tabelada oran yüksekti ama bu tabela yalnızca uzun süreli konaklamalarda kullanıldı. Müdür gelecek ay iki tabelayı tüm odalarda dönüşümlü kullanacak.\n\nHangi fark karşılaştırmayı zorlaştırıyor?",
+    "explanation": "İkinci tabela yalnızca uzun konaklamalarda denenmiş."
+  },
+  {
+    "id": 325,
+    "category": "Okuma",
+    "question": "A hotel invited guests to reuse towels. The first sign stressed environmental benefits. A second sign stated that most previous guests had reused theirs. Reuse was higher with the second sign, but it appeared only in rooms for longer stays. The manager will rotate both signs among all rooms next month.\n\nWhy rotate the signs?",
+    "options": [
+      "To raise prices",
+      "To shorten all visits",
+      "To replace damaged towels",
+      "To make the comparison fairer"
+    ],
+    "answer": "D",
+    "translation": "Daha adil bir karşılaştırma için",
+    "promptTr": "Bir otel konuklardan havluları yeniden kullanmalarını istedi. İlk tabela çevresel faydaları, ikincisi önceki konukların çoğunun havluları yeniden kullandığını vurguladı. İkinci tabelada oran yüksekti ama bu tabela yalnızca uzun süreli konaklamalarda kullanıldı. Müdür gelecek ay iki tabelayı tüm odalarda dönüşümlü kullanacak.\n\nTabelalar neden dönüşümlü kullanılacak?",
+    "explanation": "Aynı odalarda iki mesaj da denenerek oda dağılımının etkisi azalır."
+  },
+  {
+    "id": 326,
+    "category": "Okuma",
+    "question": "A theater sold 300 tickets at ten pounds each on Friday. On Saturday it reduced the price by two pounds and sold 360 tickets. The director praised the larger audience, while the accountant pointed out that ticket revenue had fallen. Neither figure includes sales of food or drinks.\n\nWhat was the Saturday price?",
+    "options": [
+      "£8",
+      "£12",
+      "£2",
+      "£10"
+    ],
+    "answer": "A",
+    "translation": "8 sterlin",
+    "promptTr": "Tiyatro cuma günü on sterlinden 300 bilet sattı. Cumartesi fiyatı iki sterlin düşürüp 360 bilet sattı. Yönetmen daha büyük seyirci kitlesini överken muhasebeci bilet gelirinin düştüğünü söyledi. İki tutara da yiyecek içecek satışları dahil değil.\n\nCumartesi fiyatı neydi?",
+    "explanation": "On sterlinden iki çıkarılır."
+  },
+  {
+    "id": 327,
+    "category": "Okuma",
+    "question": "A theater sold 300 tickets at ten pounds each on Friday. On Saturday it reduced the price by two pounds and sold 360 tickets. The director praised the larger audience, while the accountant pointed out that ticket revenue had fallen. Neither figure includes sales of food or drinks.\n\nHow many extra tickets were sold on Saturday?",
+    "options": [
+      "30",
+      "60",
+      "90",
+      "20"
+    ],
+    "answer": "B",
+    "translation": "60",
+    "promptTr": "Tiyatro cuma günü on sterlinden 300 bilet sattı. Cumartesi fiyatı iki sterlin düşürüp 360 bilet sattı. Yönetmen daha büyük seyirci kitlesini överken muhasebeci bilet gelirinin düştüğünü söyledi. İki tutara da yiyecek içecek satışları dahil değil.\n\nCumartesi kaç fazla bilet satıldı?",
+    "explanation": "360 ile 300 arasındaki farktır."
+  },
+  {
+    "id": 328,
+    "category": "Okuma",
+    "question": "A theater sold 300 tickets at ten pounds each on Friday. On Saturday it reduced the price by two pounds and sold 360 tickets. The director praised the larger audience, while the accountant pointed out that ticket revenue had fallen. Neither figure includes sales of food or drinks.\n\nWhich day generated more ticket revenue?",
+    "options": [
+      "Both equally",
+      "Impossible to calculate",
+      "Saturday",
+      "Friday"
+    ],
+    "answer": "D",
+    "translation": "Cuma",
+    "promptTr": "Tiyatro cuma günü on sterlinden 300 bilet sattı. Cumartesi fiyatı iki sterlin düşürüp 360 bilet sattı. Yönetmen daha büyük seyirci kitlesini överken muhasebeci bilet gelirinin düştüğünü söyledi. İki tutara da yiyecek içecek satışları dahil değil.\n\nHangi gün daha çok bilet geliri sağladı?",
+    "explanation": "Cuma 3000, cumartesi 2880 sterlin gelir elde edildi."
+  },
+  {
+    "id": 329,
+    "category": "Okuma",
+    "question": "A theater sold 300 tickets at ten pounds each on Friday. On Saturday it reduced the price by two pounds and sold 360 tickets. The director praised the larger audience, while the accountant pointed out that ticket revenue had fallen. Neither figure includes sales of food or drinks.\n\nHow much did ticket revenue change in absolute terms?",
+    "options": [
+      "£120",
+      "£240",
+      "£60",
+      "£600"
+    ],
+    "answer": "A",
+    "translation": "120 sterlin",
+    "promptTr": "Tiyatro cuma günü on sterlinden 300 bilet sattı. Cumartesi fiyatı iki sterlin düşürüp 360 bilet sattı. Yönetmen daha büyük seyirci kitlesini överken muhasebeci bilet gelirinin düştüğünü söyledi. İki tutara da yiyecek içecek satışları dahil değil.\n\nBilet gelirindeki farkın mutlak değeri neydi?",
+    "explanation": "3000 ile 2880 arasındaki fark 120’dir."
+  },
+  {
+    "id": 330,
+    "category": "Okuma",
+    "question": "A theater sold 300 tickets at ten pounds each on Friday. On Saturday it reduced the price by two pounds and sold 360 tickets. The director praised the larger audience, while the accountant pointed out that ticket revenue had fallen. Neither figure includes sales of food or drinks.\n\nWhy can we not compare total sales income?",
+    "options": [
+      "Refreshment sales are missing.",
+      "Friday attendance is missing.",
+      "The accountant canceled the show.",
+      "Both prices are unknown."
+    ],
+    "answer": "A",
+    "translation": "Yiyecek içecek satışları eksik.",
+    "promptTr": "Tiyatro cuma günü on sterlinden 300 bilet sattı. Cumartesi fiyatı iki sterlin düşürüp 360 bilet sattı. Yönetmen daha büyük seyirci kitlesini överken muhasebeci bilet gelirinin düştüğünü söyledi. İki tutara da yiyecek içecek satışları dahil değil.\n\nToplam satış gelirlerini neden karşılaştıramıyoruz?",
+    "explanation": "Bilet geliri dışındaki satışlar açıklanmamış."
+  },
+  {
+    "id": 331,
+    "category": "Okuma",
+    "question": "The city offered free bicycle repairs at a central workshop. Many visitors came from nearby streets, but almost nobody came from the hills. A survey found that residents there could not easily transport broken bicycles downhill. A mobile team will now visit the hills every other Wednesday, beginning on June 3.\n\nWhat was offered at no charge?",
+    "options": [
+      "Driving lessons",
+      "Bus rides",
+      "Bicycle repairs",
+      "New bicycles"
+    ],
+    "answer": "C",
+    "translation": "Bisiklet tamiri",
+    "promptTr": "Şehir merkezde ücretsiz bisiklet tamiri sundu. Yakın sokaklardan birçok kişi geldi ama tepelerden neredeyse kimse gelmedi. Anket orada yaşayanların bozuk bisikletleri yokuş aşağı taşımakta zorlandığını gösterdi. Gezici ekip 3 Haziran’dan itibaren iki haftada bir çarşamba günleri tepelere gidecek.\n\nÜcretsiz sunulan neydi?",
+    "explanation": "Free repairs ücretsiz tamiri ifade eder."
+  },
+  {
+    "id": 332,
+    "category": "Okuma",
+    "question": "The city offered free bicycle repairs at a central workshop. Many visitors came from nearby streets, but almost nobody came from the hills. A survey found that residents there could not easily transport broken bicycles downhill. A mobile team will now visit the hills every other Wednesday, beginning on June 3.\n\nWho used the workshop most readily?",
+    "options": [
+      "Nearby residents",
+      "Tourists only",
+      "Hill residents",
+      "Team members only"
+    ],
+    "answer": "A",
+    "translation": "Yakın çevre sakinleri",
+    "promptTr": "Şehir merkezde ücretsiz bisiklet tamiri sundu. Yakın sokaklardan birçok kişi geldi ama tepelerden neredeyse kimse gelmedi. Anket orada yaşayanların bozuk bisikletleri yokuş aşağı taşımakta zorlandığını gösterdi. Gezici ekip 3 Haziran’dan itibaren iki haftada bir çarşamba günleri tepelere gidecek.\n\nAtölyeden en kolay kimler yararlandı?",
+    "explanation": "Yakın sokaklardan çok sayıda ziyaretçi geldi."
+  },
+  {
+    "id": 333,
+    "category": "Okuma",
+    "question": "The city offered free bicycle repairs at a central workshop. Many visitors came from nearby streets, but almost nobody came from the hills. A survey found that residents there could not easily transport broken bicycles downhill. A mobile team will now visit the hills every other Wednesday, beginning on June 3.\n\nWhat does “there” refer to?",
+    "options": [
+      "The river",
+      "The central shop",
+      "The survey office",
+      "The hills"
+    ],
+    "answer": "D",
+    "translation": "Tepeler",
+    "promptTr": "Şehir merkezde ücretsiz bisiklet tamiri sundu. Yakın sokaklardan birçok kişi geldi ama tepelerden neredeyse kimse gelmedi. Anket orada yaşayanların bozuk bisikletleri yokuş aşağı taşımakta zorlandığını gösterdi. Gezici ekip 3 Haziran’dan itibaren iki haftada bir çarşamba günleri tepelere gidecek.\n\nThere nereyi gösteriyor?",
+    "explanation": "Önceki cümlede katılımı düşük bölge tepelerdir."
+  },
+  {
+    "id": 334,
+    "category": "Okuma",
+    "question": "The city offered free bicycle repairs at a central workshop. Many visitors came from nearby streets, but almost nobody came from the hills. A survey found that residents there could not easily transport broken bicycles downhill. A mobile team will now visit the hills every other Wednesday, beginning on June 3.\n\nWhen is the second mobile visit scheduled?",
+    "options": [
+      "June 24",
+      "June 10",
+      "July 3",
+      "June 17"
+    ],
+    "answer": "D",
+    "translation": "17 Haziran",
+    "promptTr": "Şehir merkezde ücretsiz bisiklet tamiri sundu. Yakın sokaklardan birçok kişi geldi ama tepelerden neredeyse kimse gelmedi. Anket orada yaşayanların bozuk bisikletleri yokuş aşağı taşımakta zorlandığını gösterdi. Gezici ekip 3 Haziran’dan itibaren iki haftada bir çarşamba günleri tepelere gidecek.\n\nİkinci gezici ziyaret ne zaman?",
+    "explanation": "Every other Wednesday iki haftada bir demektir."
+  },
+  {
+    "id": 335,
+    "category": "Okuma",
+    "question": "The city offered free bicycle repairs at a central workshop. Many visitors came from nearby streets, but almost nobody came from the hills. A survey found that residents there could not easily transport broken bicycles downhill. A mobile team will now visit the hills every other Wednesday, beginning on June 3.\n\nWhich barrier does the change address?",
+    "options": [
+      "Learning road signs",
+      "Moving a damaged bicycle",
+      "Paying a repair fee",
+      "Finding a new bicycle"
+    ],
+    "answer": "B",
+    "translation": "Bozuk bisikleti taşımak",
+    "promptTr": "Şehir merkezde ücretsiz bisiklet tamiri sundu. Yakın sokaklardan birçok kişi geldi ama tepelerden neredeyse kimse gelmedi. Anket orada yaşayanların bozuk bisikletleri yokuş aşağı taşımakta zorlandığını gösterdi. Gezici ekip 3 Haziran’dan itibaren iki haftada bir çarşamba günleri tepelere gidecek.\n\nDeğişiklik hangi engeli gideriyor?",
+    "explanation": "Tamirciler bölgeye gidince taşıma gereksinimi azalır."
+  },
+  {
+    "id": 336,
+    "category": "Okuma",
+    "question": "Two teams designed a water filter for a remote camp. Model A filtered twice as much water per hour as Model B but needed electricity. Model B worked by gravity and weighed half as much. Since the camp had no power supply and all equipment had to be carried on foot, the hikers chose B.\n\nWhich model processed water faster?",
+    "options": [
+      "B",
+      "Both equally",
+      "Neither worked",
+      "A"
+    ],
+    "answer": "D",
+    "translation": "A modeli",
+    "promptTr": "İki ekip uzak bir kamp için su filtresi tasarladı. A modeli saatte B’nin iki katı su süzüyordu ama elektrik gerekiyordu. B yer çekimiyle çalışıyor ve yarısı kadar ağırlığa sahipti. Kampta elektrik olmadığı ve ekipman yürüyerek taşınacağı için yürüyüşçüler B’yi seçti.\n\nHangi model suyu daha hızlı süzdü?",
+    "explanation": "Saatlik kapasitesi B’nin iki katıdır."
+  },
+  {
+    "id": 337,
+    "category": "Okuma",
+    "question": "Two teams designed a water filter for a remote camp. Model A filtered twice as much water per hour as Model B but needed electricity. Model B worked by gravity and weighed half as much. Since the camp had no power supply and all equipment had to be carried on foot, the hikers chose B.\n\nWhat powers B?",
+    "options": [
+      "Fuel",
+      "Gravity",
+      "Solar panels",
+      "Electricity"
+    ],
+    "answer": "B",
+    "translation": "Yer çekimi",
+    "promptTr": "İki ekip uzak bir kamp için su filtresi tasarladı. A modeli saatte B’nin iki katı su süzüyordu ama elektrik gerekiyordu. B yer çekimiyle çalışıyor ve yarısı kadar ağırlığa sahipti. Kampta elektrik olmadığı ve ekipman yürüyerek taşınacağı için yürüyüşçüler B’yi seçti.\n\nB’yi ne çalıştırıyor?",
+    "explanation": "Worked by gravity çalışma ilkesini belirtir."
+  },
+  {
+    "id": 338,
+    "category": "Okuma",
+    "question": "Two teams designed a water filter for a remote camp. Model A filtered twice as much water per hour as Model B but needed electricity. Model B worked by gravity and weighed half as much. Since the camp had no power supply and all equipment had to be carried on foot, the hikers chose B.\n\nIf A weighs six kilograms, how heavy is B?",
+    "options": [
+      "Two kilograms",
+      "Three kilograms",
+      "Six kilograms",
+      "Twelve kilograms"
+    ],
+    "answer": "B",
+    "translation": "Üç kilogram",
+    "promptTr": "İki ekip uzak bir kamp için su filtresi tasarladı. A modeli saatte B’nin iki katı su süzüyordu ama elektrik gerekiyordu. B yer çekimiyle çalışıyor ve yarısı kadar ağırlığa sahipti. Kampta elektrik olmadığı ve ekipman yürüyerek taşınacağı için yürüyüşçüler B’yi seçti.\n\nA altı kiloysa B kaç kilo?",
+    "explanation": "Half as much yarısı anlamındadır."
+  },
+  {
+    "id": 339,
+    "category": "Okuma",
+    "question": "Two teams designed a water filter for a remote camp. Model A filtered twice as much water per hour as Model B but needed electricity. Model B worked by gravity and weighed half as much. Since the camp had no power supply and all equipment had to be carried on foot, the hikers chose B.\n\nHow was the equipment transported?",
+    "options": [
+      "On foot",
+      "By truck",
+      "By boat",
+      "By helicopter"
+    ],
+    "answer": "A",
+    "translation": "Yürüyerek",
+    "promptTr": "İki ekip uzak bir kamp için su filtresi tasarladı. A modeli saatte B’nin iki katı su süzüyordu ama elektrik gerekiyordu. B yer çekimiyle çalışıyor ve yarısı kadar ağırlığa sahipti. Kampta elektrik olmadığı ve ekipman yürüyerek taşınacağı için yürüyüşçüler B’yi seçti.\n\nEkipman nasıl taşındı?",
+    "explanation": "On foot doğrudan taşıma koşulunu anlatır."
+  },
+  {
+    "id": 340,
+    "category": "Okuma",
+    "question": "Two teams designed a water filter for a remote camp. Model A filtered twice as much water per hour as Model B but needed electricity. Model B worked by gravity and weighed half as much. Since the camp had no power supply and all equipment had to be carried on foot, the hikers chose B.\n\nWhat best explains the choice?",
+    "options": [
+      "Speed and lower price",
+      "Portability and independence from power",
+      "Availability of electricity",
+      "Greater capacity alone"
+    ],
+    "answer": "B",
+    "translation": "Taşıma kolaylığı ve elektrik gerektirmemesi",
+    "promptTr": "İki ekip uzak bir kamp için su filtresi tasarladı. A modeli saatte B’nin iki katı su süzüyordu ama elektrik gerekiyordu. B yer çekimiyle çalışıyor ve yarısı kadar ağırlığa sahipti. Kampta elektrik olmadığı ve ekipman yürüyerek taşınacağı için yürüyüşçüler B’yi seçti.\n\nSeçimi en iyi ne açıklıyor?",
+    "explanation": "B hem hafif hem elektriksiz çalışıyor."
+  },
+  {
+    "id": 341,
+    "category": "Okuma",
+    "question": "At a language club, learners first read a story silently. Half then retold it to a partner, while the rest read it again. The groups scored equally on a quiz that afternoon. Seven days later, however, the storytellers recalled more events. The club has not yet tested whether the effect lasts a month.\n\nWhat did everyone do first?",
+    "options": [
+      "Retold the plot",
+      "Read silently",
+      "Wrote an ending",
+      "Took a quiz"
+    ],
+    "answer": "B",
+    "translation": "Sessizce okudu",
+    "promptTr": "Bir dil kulübünde öğrenciler önce bir öyküyü sessizce okudu. Yarısı bir arkadaşına anlattı, kalanı tekrar okudu. O öğleden sonra iki grup eşit puan aldı. Yedi gün sonra anlatanlar daha çok olay hatırladı. Kulüp etkinin bir ay sürüp sürmediğini henüz sınamadı.\n\nHerkes önce ne yaptı?",
+    "explanation": "İlk aşama herkes için ortaktı."
+  },
+  {
+    "id": 342,
+    "category": "Okuma",
+    "question": "At a language club, learners first read a story silently. Half then retold it to a partner, while the rest read it again. The groups scored equally on a quiz that afternoon. Seven days later, however, the storytellers recalled more events. The club has not yet tested whether the effect lasts a month.\n\nWhat did the second group do next?",
+    "options": [
+      "Read the story again",
+      "Translated the text",
+      "Performed a play",
+      "Changed partners"
+    ],
+    "answer": "A",
+    "translation": "Öyküyü tekrar okudu",
+    "promptTr": "Bir dil kulübünde öğrenciler önce bir öyküyü sessizce okudu. Yarısı bir arkadaşına anlattı, kalanı tekrar okudu. O öğleden sonra iki grup eşit puan aldı. Yedi gün sonra anlatanlar daha çok olay hatırladı. Kulüp etkinin bir ay sürüp sürmediğini henüz sınamadı.\n\nİkinci grup daha sonra ne yaptı?",
+    "explanation": "The rest diğer yarıyı gösterir."
+  },
+  {
+    "id": 343,
+    "category": "Okuma",
+    "question": "At a language club, learners first read a story silently. Half then retold it to a partner, while the rest read it again. The groups scored equally on a quiz that afternoon. Seven days later, however, the storytellers recalled more events. The club has not yet tested whether the effect lasts a month.\n\nWhen were the scores equal?",
+    "options": [
+      "After seven days",
+      "Before reading",
+      "That afternoon",
+      "After a month"
+    ],
+    "answer": "C",
+    "translation": "O öğleden sonra",
+    "promptTr": "Bir dil kulübünde öğrenciler önce bir öyküyü sessizce okudu. Yarısı bir arkadaşına anlattı, kalanı tekrar okudu. O öğleden sonra iki grup eşit puan aldı. Yedi gün sonra anlatanlar daha çok olay hatırladı. Kulüp etkinin bir ay sürüp sürmediğini henüz sınamadı.\n\nPuanlar ne zaman eşitti?",
+    "explanation": "İlk sınavda fark yoktu."
+  },
+  {
+    "id": 344,
+    "category": "Okuma",
+    "question": "At a language club, learners first read a story silently. Half then retold it to a partner, while the rest read it again. The groups scored equally on a quiz that afternoon. Seven days later, however, the storytellers recalled more events. The club has not yet tested whether the effect lasts a month.\n\nWho remembered more after a week?",
+    "options": [
+      "Both groups equally",
+      "Those who retold the story",
+      "The instructors",
+      "Those who read twice"
+    ],
+    "answer": "B",
+    "translation": "Öyküyü anlatanlar",
+    "promptTr": "Bir dil kulübünde öğrenciler önce bir öyküyü sessizce okudu. Yarısı bir arkadaşına anlattı, kalanı tekrar okudu. O öğleden sonra iki grup eşit puan aldı. Yedi gün sonra anlatanlar daha çok olay hatırladı. Kulüp etkinin bir ay sürüp sürmediğini henüz sınamadı.\n\nBir hafta sonra kim daha çok hatırladı?",
+    "explanation": "Storytellers öyküyü başkasına anlatan gruptur."
+  },
+  {
+    "id": 345,
+    "category": "Okuma",
+    "question": "At a language club, learners first read a story silently. Half then retold it to a partner, while the rest read it again. The groups scored equally on a quiz that afternoon. Seven days later, however, the storytellers recalled more events. The club has not yet tested whether the effect lasts a month.\n\nWhich claim goes beyond the evidence?",
+    "options": [
+      "A delayed quiz showed a difference.",
+      "The benefit lasts a month.",
+      "There were two groups.",
+      "A partner heard the story."
+    ],
+    "answer": "B",
+    "translation": "Fayda bir ay sürer.",
+    "promptTr": "Bir dil kulübünde öğrenciler önce bir öyküyü sessizce okudu. Yarısı bir arkadaşına anlattı, kalanı tekrar okudu. O öğleden sonra iki grup eşit puan aldı. Yedi gün sonra anlatanlar daha çok olay hatırladı. Kulüp etkinin bir ay sürüp sürmediğini henüz sınamadı.\n\nHangi iddia kanıtların ötesine geçiyor?",
+    "explanation": "Bir aylık etki henüz sınanmadı."
+  },
+  {
+    "id": 346,
+    "category": "Okuma",
+    "question": "A community garden has twelve plots. Four are reserved for schools and two for a local shelter. The rest are rented to individuals for one season. When demand exceeded supply, the organizers replaced the waiting list with a lottery. Previous renters may enter, but they receive no priority.\n\nHow many plots are for individuals?",
+    "options": [
+      "Six",
+      "Eight",
+      "Four",
+      "Ten"
+    ],
+    "answer": "A",
+    "translation": "Altı",
+    "promptTr": "Bir topluluk bahçesinde on iki parsel var. Dördü okullara, ikisi yerel bir barınma merkezine ayrılmış. Kalanlar bir sezonluğuna bireylere kiralanıyor. Talep arzı aşınca bekleme listesi yerine kura getirildi. Önceki kiracılar katılabilir ancak öncelik alamaz.\n\nBireylere kaç parsel ayrılıyor?",
+    "explanation": "On ikiden dört ve iki çıkarılır."
+  },
+  {
+    "id": 347,
+    "category": "Okuma",
+    "question": "A community garden has twelve plots. Four are reserved for schools and two for a local shelter. The rest are rented to individuals for one season. When demand exceeded supply, the organizers replaced the waiting list with a lottery. Previous renters may enter, but they receive no priority.\n\nHow long is a rental?",
+    "options": [
+      "Four years",
+      "Two seasons",
+      "One season",
+      "One month"
+    ],
+    "answer": "C",
+    "translation": "Bir sezon",
+    "promptTr": "Bir topluluk bahçesinde on iki parsel var. Dördü okullara, ikisi yerel bir barınma merkezine ayrılmış. Kalanlar bir sezonluğuna bireylere kiralanıyor. Talep arzı aşınca bekleme listesi yerine kura getirildi. Önceki kiracılar katılabilir ancak öncelik alamaz.\n\nKiralama süresi nedir?",
+    "explanation": "For one season süreyi açıklar."
+  },
+  {
+    "id": 348,
+    "category": "Okuma",
+    "question": "A community garden has twelve plots. Four are reserved for schools and two for a local shelter. The rest are rented to individuals for one season. When demand exceeded supply, the organizers replaced the waiting list with a lottery. Previous renters may enter, but they receive no priority.\n\nWhy did the organizers change the system?",
+    "options": [
+      "The shelter closed.",
+      "There were more applicants than plots.",
+      "Nobody wanted a plot.",
+      "Schools withdrew."
+    ],
+    "answer": "B",
+    "translation": "Başvuran sayısı parsel sayısını aştı.",
+    "promptTr": "Bir topluluk bahçesinde on iki parsel var. Dördü okullara, ikisi yerel bir barınma merkezine ayrılmış. Kalanlar bir sezonluğuna bireylere kiralanıyor. Talep arzı aşınca bekleme listesi yerine kura getirildi. Önceki kiracılar katılabilir ancak öncelik alamaz.\n\nDüzenleyiciler sistemi neden değiştirdi?",
+    "explanation": "Demand exceeded supply talebin arzdan fazla olmasıdır."
+  },
+  {
+    "id": 349,
+    "category": "Okuma",
+    "question": "A community garden has twelve plots. Four are reserved for schools and two for a local shelter. The rest are rented to individuals for one season. When demand exceeded supply, the organizers replaced the waiting list with a lottery. Previous renters may enter, but they receive no priority.\n\nWhat replaced the waiting list?",
+    "options": [
+      "An auction",
+      "A written exam",
+      "A higher fee",
+      "A random draw"
+    ],
+    "answer": "D",
+    "translation": "Kura",
+    "promptTr": "Bir topluluk bahçesinde on iki parsel var. Dördü okullara, ikisi yerel bir barınma merkezine ayrılmış. Kalanlar bir sezonluğuna bireylere kiralanıyor. Talep arzı aşınca bekleme listesi yerine kura getirildi. Önceki kiracılar katılabilir ancak öncelik alamaz.\n\nBekleme listesinin yerini ne aldı?",
+    "explanation": "Lottery burada rastgele seçim demektir."
+  },
+  {
+    "id": 350,
+    "category": "Okuma",
+    "question": "A community garden has twelve plots. Four are reserved for schools and two for a local shelter. The rest are rented to individuals for one season. When demand exceeded supply, the organizers replaced the waiting list with a lottery. Previous renters may enter, but they receive no priority.\n\nWhat can former renters do?",
+    "options": [
+      "Keep a plot automatically",
+      "Apply on equal terms",
+      "Rent only school plots",
+      "Choose before everyone else"
+    ],
+    "answer": "B",
+    "translation": "Eşit koşullarda başvurmak",
+    "promptTr": "Bir topluluk bahçesinde on iki parsel var. Dördü okullara, ikisi yerel bir barınma merkezine ayrılmış. Kalanlar bir sezonluğuna bireylere kiralanıyor. Talep arzı aşınca bekleme listesi yerine kura getirildi. Önceki kiracılar katılabilir ancak öncelik alamaz.\n\nEski kiracılar ne yapabilir?",
+    "explanation": "Katılabilirler ancak öncelikleri yoktur."
+  }
+]
