@@ -1,0 +1,56 @@
+name: TEST F Android
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Open source archive if needed
+        if: ${{ hashFiles('pubspec.yaml') == '' }}
+        run: |
+          python3 -m zipfile -e TEST_F_GitHub.zip .
+          test -f lib/main.dart
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.32.8'
+          channel: stable
+          cache: true
+
+      - name: Test and build TEST F
+        env:
+          STABLE: ${{ secrets.TEST_F_SIGNING != '' }}
+        run: bash tools/ci.sh
+
+      - name: Sign and verify APK
+        env:
+          TEST_F_SIGNING: ${{ secrets.TEST_F_SIGNING }}
+        run: bash tools/sign.sh
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: TEST-F-Android
+          path: TEST-F*.apk
+          if-no-files-found: error
